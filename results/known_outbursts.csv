@@ -1,0 +1,8 @@
+Name,reported,plates,deepest,passing_plates,alert,source
+RX J0643.9-2052,1917 Feb 16,8,12.438653,,False,AC 2000.2 catalogue; VSX remark (Schmeer)
+ASASSN-22jz,1920 Apr 14 and 22,10,14.278168,am15100,False,Harvard; Schmeer in vsnet-alert 26903
+SDSS J102905.24+485515.2,1935 Apr 4 to 26,13,15.975416,ac32620 ac32633 ai32074 rh06554 rl00397 rl00400,True,Harvard; VSX remark (Schmeer)
+PQ And,1938 Aug and Sep,24,15.1756315,i56158,False,Sonneberg; Richter 1990 (IBVS 3546)
+ASASSN-19aec,1938 Dec 26,17,15.456009,ac34649,False,Harvard; VSX remark (Schmeer)
+PQ And,1967 Mar 7,0,,,False,Sonneberg; Richter 1990 (IBVS 3546)
+OV Boo,1984 Jul 2,5,14.763513,,False,Harvard; Bengtsson in vsnet-alert 20792

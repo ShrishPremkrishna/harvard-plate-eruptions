@@ -1,0 +1,16 @@
+quantity,value
+spells,3968.0
+stars,26.0
+found,286.0
+timed,462.0
+opportunities,390.0
+opportunities_found,283.0
+opportunities_found_own,274.0
+opportunity_stars,18.0
+without_ss_cyg,175.0
+without_ss_cyg_found,121.0
+mean_of_stars,0.546472690123241
+star_bootstrap_low,0.5508474576271186
+star_bootstrap_high,0.7793822013341419
+shifted_opportunities,1365.0
+shifted_found,239.0

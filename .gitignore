@@ -1,0 +1,8 @@
+data/
+__pycache__/
+.venv/
+# Large extracts of archive measurements, rebuilt by the programs
+results/search_coverage.csv.gz
+results/search_members.csv.gz
+results/search_triggers.csv.gz
+results/blank_triggers.csv.gz

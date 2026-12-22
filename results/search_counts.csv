@@ -1,0 +1,1225 @@
+key,label,mode,has_entry,searchable,plates,triggers,groups,Name,kind
+v10875850,0,own,False,True,6514,0,0,Gaia DR3 375654744699712512,wz
+v10875850,0,all,False,True,6514,0,0,Gaia DR3 375654744699712512,wz
+v10875850,0,unguarded,False,True,6514,0,0,Gaia DR3 375654744699712512,wz
+v10875850,1,own,True,True,6523,0,0,Gaia DR3 375654744699712512,wz
+v10875850,1,all,True,True,6523,0,0,Gaia DR3 375654744699712512,wz
+v10875850,1,unguarded,True,True,6523,0,0,Gaia DR3 375654744699712512,wz
+v10875850,2,own,True,True,6490,0,0,Gaia DR3 375654744699712512,wz
+v10875850,2,all,True,True,6490,0,0,Gaia DR3 375654744699712512,wz
+v10875850,2,unguarded,True,True,6490,0,0,Gaia DR3 375654744699712512,wz
+v1500041,0,own,False,True,5355,0,0,TCP J00590972+3438357,wz
+v1500041,0,all,False,True,5355,5,1,TCP J00590972+3438357,wz
+v1500041,0,unguarded,False,True,5355,5,1,TCP J00590972+3438357,wz
+v1500041,1,own,True,True,5340,0,0,TCP J00590972+3438357,wz
+v1500041,1,all,True,True,5340,0,0,TCP J00590972+3438357,wz
+v1500041,1,unguarded,True,True,5340,0,0,TCP J00590972+3438357,wz
+v1500041,2,own,True,True,5345,0,0,TCP J00590972+3438357,wz
+v1500041,2,all,True,True,5345,0,0,TCP J00590972+3438357,wz
+v1500041,2,unguarded,True,True,5345,0,0,TCP J00590972+3438357,wz
+v2345965,0,own,False,True,6724,0,0,PNV J00215475+5231007,wz
+v2345965,0,all,False,True,6724,1,0,PNV J00215475+5231007,wz
+v2345965,0,unguarded,False,True,6724,1,0,PNV J00215475+5231007,wz
+v2345965,1,own,True,True,6716,0,0,PNV J00215475+5231007,wz
+v2345965,1,all,True,True,6716,0,0,PNV J00215475+5231007,wz
+v2345965,1,unguarded,True,True,6716,0,0,PNV J00215475+5231007,wz
+v2345965,2,own,True,True,6618,0,0,PNV J00215475+5231007,wz
+v2345965,2,all,True,True,6618,0,0,PNV J00215475+5231007,wz
+v2345965,2,unguarded,True,True,6618,0,0,PNV J00215475+5231007,wz
+v2389549,0,own,False,True,4570,0,0,TCP J00003597+1757408,wz
+v2389549,0,all,False,True,4570,0,0,TCP J00003597+1757408,wz
+v2389549,0,unguarded,False,True,4570,4,0,TCP J00003597+1757408,wz
+v2389549,1,own,True,True,4684,0,0,TCP J00003597+1757408,wz
+v2389549,1,all,True,True,4684,0,0,TCP J00003597+1757408,wz
+v2389549,1,unguarded,True,True,4684,74,16,TCP J00003597+1757408,wz
+v2389549,2,own,True,True,4991,0,0,TCP J00003597+1757408,wz
+v2389549,2,all,True,True,4991,6,1,TCP J00003597+1757408,wz
+v2389549,2,unguarded,True,True,4991,15,2,TCP J00003597+1757408,wz
+v260,0,own,False,False,3619,0,0,LL And,wz
+v260,0,all,False,False,3619,0,0,LL And,wz
+v260,0,unguarded,False,False,3619,0,0,LL And,wz
+v260,1,own,True,True,3619,0,0,LL And,wz
+v260,1,all,True,True,3619,0,0,LL And,wz
+v260,1,unguarded,True,True,3619,0,0,LL And,wz
+v260,2,own,True,True,3648,0,0,LL And,wz
+v260,2,all,True,True,3648,0,0,LL And,wz
+v260,2,unguarded,True,True,3648,0,0,LL And,wz
+v267,0,own,False,True,5747,0,0,LS And,wz
+v267,0,all,False,True,5747,0,0,LS And,wz
+v267,0,unguarded,False,True,5747,0,0,LS And,wz
+v267,1,own,True,True,5922,0,0,LS And,wz
+v267,1,all,True,True,5922,0,0,LS And,wz
+v267,1,unguarded,True,True,5922,0,0,LS And,wz
+v267,2,own,True,True,5900,0,0,LS And,wz
+v267,2,all,True,True,5900,0,0,LS And,wz
+v267,2,unguarded,True,True,5900,0,0,LS And,wz
+v322915,0,own,False,False,2865,0,0,LU Psc,wz
+v322915,0,all,False,False,2865,0,0,LU Psc,wz
+v322915,0,unguarded,False,False,2865,0,0,LU Psc,wz
+v322915,1,own,True,True,2865,0,0,LU Psc,wz
+v322915,1,all,True,True,2865,0,0,LU Psc,wz
+v322915,1,unguarded,True,True,2865,0,0,LU Psc,wz
+v322915,2,own,True,True,2865,0,0,LU Psc,wz
+v322915,2,all,True,True,2865,0,0,LU Psc,wz
+v322915,2,unguarded,True,True,2865,0,0,LU Psc,wz
+v10875922,0,own,False,True,4100,0,0,TCP J02191736+2857158,wz
+v10875922,0,all,False,True,4100,1,0,TCP J02191736+2857158,wz
+v10875922,0,unguarded,False,True,4100,1,0,TCP J02191736+2857158,wz
+v10875922,1,own,True,True,4102,0,0,TCP J02191736+2857158,wz
+v10875922,1,all,True,True,4102,0,0,TCP J02191736+2857158,wz
+v10875922,1,unguarded,True,True,4102,0,0,TCP J02191736+2857158,wz
+v10875922,2,own,True,True,4146,0,0,TCP J02191736+2857158,wz
+v10875922,2,all,True,True,4146,0,0,TCP J02191736+2857158,wz
+v10875922,2,unguarded,True,True,4146,0,0,TCP J02191736+2857158,wz
+v132060,0,own,True,True,3127,0,0,GY Cet,wz
+v132060,0,all,True,True,3127,4,1,GY Cet,wz
+v132060,0,unguarded,True,True,3127,4,1,GY Cet,wz
+v132060,1,own,True,True,3127,0,0,GY Cet,wz
+v132060,1,all,True,True,3127,0,0,GY Cet,wz
+v132060,1,unguarded,True,True,3127,0,0,GY Cet,wz
+v132060,2,own,True,True,3160,0,0,GY Cet,wz
+v132060,2,all,True,True,3160,0,0,GY Cet,wz
+v132060,2,unguarded,True,True,3160,0,0,GY Cet,wz
+v1500094,0,own,False,True,7625,0,0,ASASSN-19ado,wz
+v1500094,0,all,False,True,7625,0,0,ASASSN-19ado,wz
+v1500094,0,unguarded,False,True,7625,0,0,ASASSN-19ado,wz
+v1500094,1,own,True,True,7635,0,0,ASASSN-19ado,wz
+v1500094,1,all,True,True,7635,1,0,ASASSN-19ado,wz
+v1500094,1,unguarded,True,True,7635,1,0,ASASSN-19ado,wz
+v1500094,2,own,True,True,7632,0,0,ASASSN-19ado,wz
+v1500094,2,all,True,True,7632,0,0,ASASSN-19ado,wz
+v1500094,2,unguarded,True,True,7632,0,0,ASASSN-19ado,wz
+v16405,0,own,True,True,2641,240,40,WX Hyi,ordinary
+v16405,0,all,True,True,2641,240,40,WX Hyi,ordinary
+v16405,0,unguarded,True,True,2641,240,40,WX Hyi,ordinary
+v16405,1,own,True,True,2594,0,0,WX Hyi,ordinary
+v16405,1,all,True,True,2594,0,0,WX Hyi,ordinary
+v16405,1,unguarded,True,True,2594,0,0,WX Hyi,ordinary
+v16405,2,own,True,True,2606,0,0,WX Hyi,ordinary
+v16405,2,all,True,True,2606,0,0,WX Hyi,ordinary
+v16405,2,unguarded,True,True,2606,0,0,WX Hyi,ordinary
+v25559,0,own,True,True,8255,2,1,UV Per,ordinary
+v25559,0,all,True,True,8255,28,3,UV Per,ordinary
+v25559,0,unguarded,True,True,8255,50,7,UV Per,ordinary
+v25559,1,own,True,True,8203,8,1,UV Per,ordinary
+v25559,1,all,True,True,8203,8,1,UV Per,ordinary
+v25559,1,unguarded,True,True,8203,11,1,UV Per,ordinary
+v25559,2,own,True,True,8255,0,0,UV Per,ordinary
+v25559,2,all,True,True,8255,1,0,UV Per,ordinary
+v25559,2,unguarded,True,True,8255,635,104,UV Per,ordinary
+v25777,0,own,True,True,6362,254,42,KT Per,ordinary
+v25777,0,all,True,True,6362,259,43,KT Per,ordinary
+v25777,0,unguarded,True,True,6362,259,44,KT Per,ordinary
+v25777,1,own,True,True,6317,1,0,KT Per,ordinary
+v25777,1,all,True,True,6317,1,0,KT Per,ordinary
+v25777,1,unguarded,True,True,6317,1,0,KT Per,ordinary
+v25777,2,own,True,True,6306,1,0,KT Per,ordinary
+v25777,2,all,True,True,6306,1,0,KT Per,ordinary
+v25777,2,unguarded,True,True,6306,1,0,KT Per,ordinary
+v71,0,own,True,True,4823,153,23,AR And,ordinary
+v71,0,all,True,True,4823,200,32,AR And,ordinary
+v71,0,unguarded,True,True,4823,200,32,AR And,ordinary
+v71,1,own,True,True,4816,0,0,AR And,ordinary
+v71,1,all,True,True,4816,0,0,AR And,ordinary
+v71,1,unguarded,True,True,4816,0,0,AR And,ordinary
+v71,2,own,True,True,4809,0,0,AR And,ordinary
+v71,2,all,True,True,4809,0,0,AR And,ordinary
+v71,2,unguarded,True,True,4809,0,0,AR And,ordinary
+v132110,0,own,False,False,3612,0,0,HP Cet,wz
+v132110,0,all,False,False,3612,0,0,HP Cet,wz
+v132110,0,unguarded,False,False,3612,0,0,HP Cet,wz
+v132110,1,own,True,True,3609,0,0,HP Cet,wz
+v132110,1,all,True,True,3609,0,0,HP Cet,wz
+v132110,1,unguarded,True,True,3609,0,0,HP Cet,wz
+v132110,2,own,True,True,3609,0,0,HP Cet,wz
+v132110,2,all,True,True,3609,0,0,HP Cet,wz
+v132110,2,unguarded,True,True,3609,0,0,HP Cet,wz
+v14265,0,own,False,False,1416,0,0,VX For,wz
+v14265,0,all,False,False,1416,0,0,VX For,wz
+v14265,0,unguarded,False,False,1416,0,0,VX For,wz
+v14265,1,own,True,True,1427,0,0,VX For,wz
+v14265,1,all,True,True,1427,0,0,VX For,wz
+v14265,1,unguarded,True,True,1427,0,0,VX For,wz
+v14265,2,own,True,True,1417,0,0,VX For,wz
+v14265,2,all,True,True,1417,0,0,VX For,wz
+v14265,2,unguarded,True,True,1417,0,0,VX For,wz
+v161033,0,own,True,True,1402,0,0,BP For,wz
+v161033,0,all,True,True,1402,0,0,BP For,wz
+v161033,0,unguarded,True,True,1402,0,0,BP For,wz
+v161033,1,own,True,True,1401,0,0,BP For,wz
+v161033,1,all,True,True,1401,0,0,BP For,wz
+v161033,1,unguarded,True,True,1401,0,0,BP For,wz
+v161033,2,own,True,True,1398,0,0,BP For,wz
+v161033,2,all,True,True,1398,0,0,BP For,wz
+v161033,2,unguarded,True,True,1398,0,0,BP For,wz
+v2225371,0,own,False,True,3960,0,0,EE Ari,wz
+v2225371,0,all,False,True,3960,0,0,EE Ari,wz
+v2225371,0,unguarded,False,True,3960,0,0,EE Ari,wz
+v2225371,1,own,True,True,3947,0,0,EE Ari,wz
+v2225371,1,all,True,True,3947,0,0,EE Ari,wz
+v2225371,1,unguarded,True,True,3947,0,0,EE Ari,wz
+v2225371,2,own,True,True,3951,0,0,EE Ari,wz
+v2225371,2,all,True,True,3951,0,0,EE Ari,wz
+v2225371,2,unguarded,True,True,3951,0,0,EE Ari,wz
+v226071,0,own,True,True,2945,0,0,HO Cet,wz
+v226071,0,all,True,True,2945,0,0,HO Cet,wz
+v226071,0,unguarded,True,True,2945,0,0,HO Cet,wz
+v226071,1,own,True,True,2950,0,0,HO Cet,wz
+v226071,1,all,True,True,2950,0,0,HO Cet,wz
+v226071,1,unguarded,True,True,2950,0,0,HO Cet,wz
+v226071,2,own,True,True,2951,0,0,HO Cet,wz
+v226071,2,all,True,True,2951,0,0,HO Cet,wz
+v226071,2,unguarded,True,True,2951,0,0,HO Cet,wz
+v2388460,0,own,False,False,2613,0,0,ATLAS23xus,wz
+v2388460,0,all,False,False,2613,0,0,ATLAS23xus,wz
+v2388460,0,unguarded,False,False,2613,0,0,ATLAS23xus,wz
+v2388460,1,own,True,True,2600,0,0,ATLAS23xus,wz
+v2388460,1,all,True,True,2600,0,0,ATLAS23xus,wz
+v2388460,1,unguarded,True,True,2600,0,0,ATLAS23xus,wz
+v2388460,2,own,True,True,2600,0,0,ATLAS23xus,wz
+v2388460,2,all,True,True,2600,0,0,ATLAS23xus,wz
+v2388460,2,unguarded,True,True,2600,0,0,ATLAS23xus,wz
+v315,0,own,True,True,4994,1,0,PQ And,wz
+v315,0,all,True,True,4994,1,0,PQ And,wz
+v315,0,unguarded,True,True,4994,1,0,PQ And,wz
+v315,1,own,True,True,4935,0,0,PQ And,wz
+v315,1,all,True,True,4935,0,0,PQ And,wz
+v315,1,unguarded,True,True,4935,0,0,PQ And,wz
+v315,2,own,True,True,4995,0,0,PQ And,wz
+v315,2,all,True,True,4995,0,0,PQ And,wz
+v315,2,unguarded,True,True,4995,0,0,PQ And,wz
+v10868363,0,own,False,False,1892,0,0,ASASSN-26ab,wz
+v10868363,0,all,False,False,1892,0,0,ASASSN-26ab,wz
+v10868363,0,unguarded,False,False,1892,0,0,ASASSN-26ab,wz
+v10868363,1,own,True,True,1819,0,0,ASASSN-26ab,wz
+v10868363,1,all,True,True,1819,0,0,ASASSN-26ab,wz
+v10868363,1,unguarded,True,True,1819,0,0,ASASSN-26ab,wz
+v10868363,2,own,True,True,1835,0,0,ASASSN-26ab,wz
+v10868363,2,all,True,True,1835,0,0,ASASSN-26ab,wz
+v10868363,2,unguarded,True,True,1835,0,0,ASASSN-26ab,wz
+v16400,0,own,True,True,3569,332,39,VW Hyi,ordinary
+v16400,0,all,True,True,3569,332,39,VW Hyi,ordinary
+v16400,0,unguarded,True,True,3569,332,39,VW Hyi,ordinary
+v16400,1,own,True,True,3414,0,0,VW Hyi,ordinary
+v16400,1,all,True,True,3414,0,0,VW Hyi,ordinary
+v16400,1,unguarded,True,True,3414,0,0,VW Hyi,ordinary
+v16400,2,own,True,True,3368,0,0,VW Hyi,ordinary
+v16400,2,all,True,True,3368,0,0,VW Hyi,ordinary
+v16400,2,unguarded,True,True,3368,0,0,VW Hyi,ordinary
+v2388353,0,own,False,True,3939,0,0,TCP J04251906+2841462,wz
+v2388353,0,all,False,True,3939,1,0,TCP J04251906+2841462,wz
+v2388353,0,unguarded,False,True,3939,1,0,TCP J04251906+2841462,wz
+v2388353,1,own,True,True,3932,0,0,TCP J04251906+2841462,wz
+v2388353,1,all,True,True,3932,0,0,TCP J04251906+2841462,wz
+v2388353,1,unguarded,True,True,3932,0,0,TCP J04251906+2841462,wz
+v2388353,2,own,True,True,3930,0,0,TCP J04251906+2841462,wz
+v2388353,2,all,True,True,3930,0,0,TCP J04251906+2841462,wz
+v2388353,2,unguarded,True,True,3930,0,0,TCP J04251906+2841462,wz
+v2390660,0,own,False,False,3423,0,0,ASASSN-24hd,wz
+v2390660,0,all,False,False,3423,0,0,ASASSN-24hd,wz
+v2390660,0,unguarded,False,False,3423,0,0,ASASSN-24hd,wz
+v2390660,1,own,True,True,3545,0,0,ASASSN-24hd,wz
+v2390660,1,all,True,True,3545,0,0,ASASSN-24hd,wz
+v2390660,1,unguarded,True,True,3545,0,0,ASASSN-24hd,wz
+v2390660,2,own,True,True,3545,0,0,ASASSN-24hd,wz
+v2390660,2,all,True,True,3545,0,0,ASASSN-24hd,wz
+v2390660,2,unguarded,True,True,3545,0,0,ASASSN-24hd,wz
+v40064,0,own,True,True,3904,16,2,NSV 1440,wz
+v40064,0,all,True,True,3904,16,2,NSV 1440,wz
+v40064,0,unguarded,True,True,3904,16,2,NSV 1440,wz
+v40064,1,own,True,True,3903,0,0,NSV 1440,wz
+v40064,1,all,True,True,3903,0,0,NSV 1440,wz
+v40064,1,unguarded,True,True,3903,0,0,NSV 1440,wz
+v40064,2,own,True,True,3914,1,0,NSV 1440,wz
+v40064,2,all,True,True,3914,1,0,NSV 1440,wz
+v40064,2,unguarded,True,True,3914,1,0,NSV 1440,wz
+v512862,0,own,False,True,2188,0,0,ASASSN-17kd,wz
+v512862,0,all,False,True,2188,0,0,ASASSN-17kd,wz
+v512862,0,unguarded,False,True,2188,0,0,ASASSN-17kd,wz
+v512862,1,own,True,True,2159,0,0,ASASSN-17kd,wz
+v512862,1,all,True,True,2159,0,0,ASASSN-17kd,wz
+v512862,1,unguarded,True,True,2159,0,0,ASASSN-17kd,wz
+v512862,2,own,True,True,2151,0,0,ASASSN-17kd,wz
+v512862,2,all,True,True,2151,0,0,ASASSN-17kd,wz
+v512862,2,unguarded,True,True,2151,0,0,ASASSN-17kd,wz
+v844361,0,own,True,True,6771,3,0,Gaia J051903.99+630340.4,ordinary
+v844361,0,all,True,True,6771,3,0,Gaia J051903.99+630340.4,ordinary
+v844361,0,unguarded,True,True,6771,3440,139,Gaia J051903.99+630340.4,ordinary
+v844361,1,own,True,True,6724,1,0,Gaia J051903.99+630340.4,ordinary
+v844361,1,all,True,True,6724,2,0,Gaia J051903.99+630340.4,ordinary
+v844361,1,unguarded,True,True,6724,3,0,Gaia J051903.99+630340.4,ordinary
+v844361,2,own,True,True,5800,0,0,Gaia J051903.99+630340.4,ordinary
+v844361,2,all,True,True,5800,1,0,Gaia J051903.99+630340.4,ordinary
+v844361,2,unguarded,True,True,5800,5,0,Gaia J051903.99+630340.4,ordinary
+v10868112,0,own,False,True,1687,0,0,TCP J05415572-2308340,wz
+v10868112,0,all,False,True,1687,0,0,TCP J05415572-2308340,wz
+v10868112,0,unguarded,False,True,1687,0,0,TCP J05415572-2308340,wz
+v10868112,1,own,True,True,1692,0,0,TCP J05415572-2308340,wz
+v10868112,1,all,True,True,1692,0,0,TCP J05415572-2308340,wz
+v10868112,1,unguarded,True,True,1692,0,0,TCP J05415572-2308340,wz
+v10868112,2,own,True,True,1699,0,0,TCP J05415572-2308340,wz
+v10868112,2,all,True,True,1699,0,0,TCP J05415572-2308340,wz
+v10868112,2,unguarded,True,True,1699,0,0,TCP J05415572-2308340,wz
+v10868182,0,own,False,True,6238,0,0,TCP J05384230+7051377,wz
+v10868182,0,all,False,True,6238,1,0,TCP J05384230+7051377,wz
+v10868182,0,unguarded,False,True,6238,1,0,TCP J05384230+7051377,wz
+v10868182,1,own,True,True,6231,0,0,TCP J05384230+7051377,wz
+v10868182,1,all,True,True,6231,1,0,TCP J05384230+7051377,wz
+v10868182,1,unguarded,True,True,6231,1,0,TCP J05384230+7051377,wz
+v10868182,2,own,True,True,6254,0,0,TCP J05384230+7051377,wz
+v10868182,2,all,True,True,6254,0,0,TCP J05384230+7051377,wz
+v10868182,2,unguarded,True,True,6254,0,0,TCP J05384230+7051377,wz
+v1499536,0,own,False,True,3425,0,0,ASASSN-19zx,wz
+v1499536,0,all,False,True,3425,3,0,ASASSN-19zx,wz
+v1499536,0,unguarded,False,True,3425,4,0,ASASSN-19zx,wz
+v1499536,1,own,True,True,3406,0,0,ASASSN-19zx,wz
+v1499536,1,all,True,True,3406,0,0,ASASSN-19zx,wz
+v1499536,1,unguarded,True,True,3406,0,0,ASASSN-19zx,wz
+v1499536,2,own,True,True,3414,0,0,ASASSN-19zx,wz
+v1499536,2,all,True,True,3414,0,0,ASASSN-19zx,wz
+v1499536,2,unguarded,True,True,3414,0,0,ASASSN-19zx,wz
+v359688,0,own,False,True,4314,0,0,V2864 Ori,wz
+v359688,0,all,False,True,4314,0,0,V2864 Ori,wz
+v359688,0,unguarded,False,True,4314,0,0,V2864 Ori,wz
+v359688,1,own,True,True,4321,0,0,V2864 Ori,wz
+v359688,1,all,True,True,4321,0,0,V2864 Ori,wz
+v359688,1,unguarded,True,True,4321,0,0,V2864 Ori,wz
+v359688,2,own,True,True,4314,0,0,V2864 Ori,wz
+v359688,2,all,True,True,4314,0,0,V2864 Ori,wz
+v359688,2,unguarded,True,True,4314,0,0,V2864 Ori,wz
+v3781,0,own,True,True,5373,455,71,SS Aur,ordinary
+v3781,0,all,True,True,5373,455,71,SS Aur,ordinary
+v3781,0,unguarded,True,True,5373,455,72,SS Aur,ordinary
+v3781,1,own,True,True,5302,0,0,SS Aur,ordinary
+v3781,1,all,True,True,5302,0,0,SS Aur,ordinary
+v3781,1,unguarded,True,True,5302,0,0,SS Aur,ordinary
+v3781,2,own,True,True,5311,0,0,SS Aur,ordinary
+v3781,2,all,True,True,5311,0,0,SS Aur,ordinary
+v3781,2,unguarded,True,True,5311,0,0,SS Aur,ordinary
+v554613,0,own,True,True,3307,0,0,PNV J05580574-0011155,wz
+v554613,0,all,True,True,3307,2,0,PNV J05580574-0011155,wz
+v554613,0,unguarded,True,True,3307,2,0,PNV J05580574-0011155,wz
+v554613,1,own,True,True,3302,0,0,PNV J05580574-0011155,wz
+v554613,1,all,True,True,3302,0,0,PNV J05580574-0011155,wz
+v554613,1,unguarded,True,True,3302,0,0,PNV J05580574-0011155,wz
+v554613,2,own,True,True,3236,0,0,PNV J05580574-0011155,wz
+v554613,2,all,True,True,3236,0,0,PNV J05580574-0011155,wz
+v554613,2,unguarded,True,True,3236,0,0,PNV J05580574-0011155,wz
+v686774,0,own,False,True,5325,0,0,TCP J05390410+4748030,wz
+v686774,0,all,False,True,5325,0,0,TCP J05390410+4748030,wz
+v686774,0,unguarded,False,True,5325,0,0,TCP J05390410+4748030,wz
+v686774,1,own,True,True,5335,0,0,TCP J05390410+4748030,wz
+v686774,1,all,True,True,5335,0,0,TCP J05390410+4748030,wz
+v686774,1,unguarded,True,True,5335,0,0,TCP J05390410+4748030,wz
+v686774,2,own,True,True,5440,0,0,TCP J05390410+4748030,wz
+v686774,2,all,True,True,5440,0,0,TCP J05390410+4748030,wz
+v686774,2,unguarded,True,True,5440,0,0,TCP J05390410+4748030,wz
+v2217384,0,own,False,True,1233,0,0,ASASSN-21et,wz
+v2217384,0,all,False,True,1233,0,0,ASASSN-21et,wz
+v2217384,0,unguarded,False,True,1233,0,0,ASASSN-21et,wz
+v2217384,1,own,True,True,1233,0,0,ASASSN-21et,wz
+v2217384,1,all,True,True,1233,0,0,ASASSN-21et,wz
+v2217384,1,unguarded,True,True,1233,0,0,ASASSN-21et,wz
+v2217384,2,own,True,True,1247,0,0,ASASSN-21et,wz
+v2217384,2,all,True,True,1247,0,0,ASASSN-21et,wz
+v2217384,2,unguarded,True,True,1247,0,0,ASASSN-21et,wz
+v2345950,0,own,False,True,3858,0,0,PNV J06245297+0208207,wz
+v2345950,0,all,False,True,3858,0,0,PNV J06245297+0208207,wz
+v2345950,0,unguarded,False,True,3858,0,0,PNV J06245297+0208207,wz
+v2345950,1,own,True,True,3803,0,0,PNV J06245297+0208207,wz
+v2345950,1,all,True,True,3803,0,0,PNV J06245297+0208207,wz
+v2345950,1,unguarded,True,True,3803,0,0,PNV J06245297+0208207,wz
+v2345950,2,own,True,True,3845,0,0,PNV J06245297+0208207,wz
+v2345950,2,all,True,True,3845,2,0,PNV J06245297+0208207,wz
+v2345950,2,unguarded,True,True,3845,2,0,PNV J06245297+0208207,wz
+v2387437,0,own,True,True,1372,2,1,ASASSN-23dr,wz
+v2387437,0,all,True,True,1372,2,1,ASASSN-23dr,wz
+v2387437,0,unguarded,True,True,1372,2,1,ASASSN-23dr,wz
+v2387437,1,own,True,True,1382,0,0,ASASSN-23dr,wz
+v2387437,1,all,True,True,1382,0,0,ASASSN-23dr,wz
+v2387437,1,unguarded,True,True,1382,0,0,ASASSN-23dr,wz
+v2387437,2,own,True,True,1379,0,0,ASASSN-23dr,wz
+v2387437,2,all,True,True,1379,0,0,ASASSN-23dr,wz
+v2387437,2,unguarded,True,True,1379,0,0,ASASSN-23dr,wz
+v251545,0,own,False,True,3966,0,0,V2828 Ori,wz
+v251545,0,all,False,True,3966,0,0,V2828 Ori,wz
+v251545,0,unguarded,False,True,3966,0,0,V2828 Ori,wz
+v251545,1,own,True,True,3990,0,0,V2828 Ori,wz
+v251545,1,all,True,True,3990,0,0,V2828 Ori,wz
+v251545,1,unguarded,True,True,3990,0,0,V2828 Ori,wz
+v251545,2,own,True,True,3973,0,0,V2828 Ori,wz
+v251545,2,all,True,True,3973,1,0,V2828 Ori,wz
+v251545,2,unguarded,True,True,3973,1,0,V2828 Ori,wz
+v300049,0,own,False,True,3985,0,0,V0805 Aur,wz
+v300049,0,all,False,True,3985,1,0,V0805 Aur,wz
+v300049,0,unguarded,False,True,3985,1,0,V0805 Aur,wz
+v300049,1,own,True,True,3978,0,0,V0805 Aur,wz
+v300049,1,all,True,True,3978,0,0,V0805 Aur,wz
+v300049,1,unguarded,True,True,3978,0,0,V0805 Aur,wz
+v300049,2,own,True,True,3977,0,0,V0805 Aur,wz
+v300049,2,all,True,True,3977,0,0,V0805 Aur,wz
+v300049,2,unguarded,True,True,3977,0,0,V0805 Aur,wz
+v400226,0,own,True,True,1287,0,0,ASASSN-15dv,wz
+v400226,0,all,True,True,1287,7,0,ASASSN-15dv,wz
+v400226,0,unguarded,True,True,1287,7,0,ASASSN-15dv,wz
+v400226,1,own,True,True,1308,0,0,ASASSN-15dv,wz
+v400226,1,all,True,True,1308,0,0,ASASSN-15dv,wz
+v400226,1,unguarded,True,True,1308,0,0,ASASSN-15dv,wz
+v400226,2,own,True,True,1294,0,0,ASASSN-15dv,wz
+v400226,2,all,True,True,1294,0,0,ASASSN-15dv,wz
+v400226,2,unguarded,True,True,1294,0,0,ASASSN-15dv,wz
+v684300,0,own,True,True,2840,0,0,TCP J06373299-0935420,wz
+v684300,0,all,True,True,2840,0,0,TCP J06373299-0935420,wz
+v684300,0,unguarded,True,True,2840,0,0,TCP J06373299-0935420,wz
+v684300,1,own,True,True,2828,0,0,TCP J06373299-0935420,wz
+v684300,1,all,True,True,2828,0,0,TCP J06373299-0935420,wz
+v684300,1,unguarded,True,True,2828,0,0,TCP J06373299-0935420,wz
+v684300,2,own,True,True,2839,0,0,TCP J06373299-0935420,wz
+v684300,2,all,True,True,2839,0,0,TCP J06373299-0935420,wz
+v684300,2,unguarded,True,True,2839,0,0,TCP J06373299-0935420,wz
+v132265,0,own,False,True,2143,0,0,RX J0643.9-2052,wz
+v132265,0,all,False,True,2143,0,0,RX J0643.9-2052,wz
+v132265,0,unguarded,False,True,2143,0,0,RX J0643.9-2052,wz
+v132265,1,own,True,True,2170,0,0,RX J0643.9-2052,wz
+v132265,1,all,True,True,2170,0,0,RX J0643.9-2052,wz
+v132265,1,unguarded,True,True,2170,0,0,RX J0643.9-2052,wz
+v132265,2,own,True,True,2154,0,0,RX J0643.9-2052,wz
+v132265,2,all,True,True,2154,0,0,RX J0643.9-2052,wz
+v132265,2,unguarded,True,True,2154,0,0,RX J0643.9-2052,wz
+v14529,0,own,True,True,3817,13,1,IR Gem,ordinary
+v14529,0,all,True,True,3817,109,16,IR Gem,ordinary
+v14529,0,unguarded,True,True,3817,121,18,IR Gem,ordinary
+v14529,1,own,True,True,3793,0,0,IR Gem,ordinary
+v14529,1,all,True,True,3793,0,0,IR Gem,ordinary
+v14529,1,unguarded,True,True,3793,0,0,IR Gem,ordinary
+v14529,2,own,True,True,3797,0,0,IR Gem,ordinary
+v14529,2,all,True,True,3797,0,0,IR Gem,ordinary
+v14529,2,unguarded,True,True,3797,0,0,IR Gem,ordinary
+v2225804,0,own,False,True,4318,0,0,TCP J07094936+1412280,wz
+v2225804,0,all,False,True,4318,2,1,TCP J07094936+1412280,wz
+v2225804,0,unguarded,False,True,4318,2,1,TCP J07094936+1412280,wz
+v2225804,1,own,True,True,4321,0,0,TCP J07094936+1412280,wz
+v2225804,1,all,True,True,4321,0,0,TCP J07094936+1412280,wz
+v2225804,1,unguarded,True,True,4321,0,0,TCP J07094936+1412280,wz
+v2225804,2,own,True,True,4321,0,0,TCP J07094936+1412280,wz
+v2225804,2,all,True,True,4321,0,0,TCP J07094936+1412280,wz
+v2225804,2,unguarded,True,True,4321,0,0,TCP J07094936+1412280,wz
+v2226032,0,own,False,True,2315,0,0,ASASSN-22bs,wz
+v2226032,0,all,False,True,2315,0,0,ASASSN-22bs,wz
+v2226032,0,unguarded,False,True,2315,0,0,ASASSN-22bs,wz
+v2226032,1,own,True,True,2330,0,0,ASASSN-22bs,wz
+v2226032,1,all,True,True,2330,0,0,ASASSN-22bs,wz
+v2226032,1,unguarded,True,True,2330,0,0,ASASSN-22bs,wz
+v2226032,2,own,True,True,2327,0,0,ASASSN-22bs,wz
+v2226032,2,all,True,True,2327,0,0,ASASSN-22bs,wz
+v2226032,2,unguarded,True,True,2327,1,0,ASASSN-22bs,wz
+v5472,0,own,True,True,1660,49,9,PU CMa,ordinary
+v5472,0,all,True,True,1660,52,10,PU CMa,ordinary
+v5472,0,unguarded,True,True,1660,52,10,PU CMa,ordinary
+v5472,1,own,True,True,1670,0,0,PU CMa,ordinary
+v5472,1,all,True,True,1670,0,0,PU CMa,ordinary
+v5472,1,unguarded,True,True,1670,0,0,PU CMa,ordinary
+v5472,2,own,True,True,1646,0,0,PU CMa,ordinary
+v5472,2,all,True,True,1646,0,0,PU CMa,ordinary
+v5472,2,unguarded,True,True,1646,0,0,PU CMa,ordinary
+v624663,0,own,False,True,4923,0,0,ASASSN-18wa,wz
+v624663,0,all,False,True,4923,1,0,ASASSN-18wa,wz
+v624663,0,unguarded,False,True,4923,1,0,ASASSN-18wa,wz
+v624663,1,own,True,True,4917,0,0,ASASSN-18wa,wz
+v624663,1,all,True,True,4917,0,0,ASASSN-18wa,wz
+v624663,1,unguarded,True,True,4917,0,0,ASASSN-18wa,wz
+v624663,2,own,True,True,4909,0,0,ASASSN-18wa,wz
+v624663,2,all,True,True,4909,0,0,ASASSN-18wa,wz
+v624663,2,unguarded,True,True,4909,0,0,ASASSN-18wa,wz
+v625839,0,own,True,True,4024,0,0,ASASSN-18abj,wz
+v625839,0,all,True,True,4024,6,1,ASASSN-18abj,wz
+v625839,0,unguarded,True,True,4024,6,1,ASASSN-18abj,wz
+v625839,1,own,True,True,4023,0,0,ASASSN-18abj,wz
+v625839,1,all,True,True,4023,0,0,ASASSN-18abj,wz
+v625839,1,unguarded,True,True,4023,0,0,ASASSN-18abj,wz
+v625839,2,own,True,True,3990,0,0,ASASSN-18abj,wz
+v625839,2,all,True,True,3990,0,0,ASASSN-18abj,wz
+v625839,2,unguarded,True,True,3990,0,0,ASASSN-18abj,wz
+v10868116,0,own,True,True,1598,0,0,1eRASS J072044.9-402838,wz
+v10868116,0,all,True,True,1598,0,0,1eRASS J072044.9-402838,wz
+v10868116,0,unguarded,True,True,1598,0,0,1eRASS J072044.9-402838,wz
+v10868116,1,own,True,True,1649,0,0,1eRASS J072044.9-402838,wz
+v10868116,1,all,True,True,1649,2,0,1eRASS J072044.9-402838,wz
+v10868116,1,unguarded,True,True,1649,2,0,1eRASS J072044.9-402838,wz
+v10868116,2,own,True,True,1643,1,0,1eRASS J072044.9-402838,wz
+v10868116,2,all,True,True,1643,1,0,1eRASS J072044.9-402838,wz
+v10868116,2,unguarded,True,True,1643,1,0,1eRASS J072044.9-402838,wz
+v14298,0,own,True,True,3729,234,41,U Gem,ordinary
+v14298,0,all,True,True,3729,234,41,U Gem,ordinary
+v14298,0,unguarded,True,True,3729,234,41,U Gem,ordinary
+v14298,1,own,True,True,3560,0,0,U Gem,ordinary
+v14298,1,all,True,True,3560,0,0,U Gem,ordinary
+v14298,1,unguarded,True,True,3560,0,0,U Gem,ordinary
+v14298,2,own,True,True,3574,0,0,U Gem,ordinary
+v14298,2,all,True,True,3574,0,0,U Gem,ordinary
+v14298,2,unguarded,True,True,3574,0,0,U Gem,ordinary
+v1500139,0,own,False,True,3324,0,0,ASASSN-19aec,wz
+v1500139,0,all,False,True,3324,1,0,ASASSN-19aec,wz
+v1500139,0,unguarded,False,True,3324,1,0,ASASSN-19aec,wz
+v1500139,1,own,True,True,3328,0,0,ASASSN-19aec,wz
+v1500139,1,all,True,True,3328,0,0,ASASSN-19aec,wz
+v1500139,1,unguarded,True,True,3328,0,0,ASASSN-19aec,wz
+v1500139,2,own,True,True,3332,0,0,ASASSN-19aec,wz
+v1500139,2,all,True,True,3332,0,0,ASASSN-19aec,wz
+v1500139,2,unguarded,True,True,3332,0,0,ASASSN-19aec,wz
+v161038,0,own,True,True,4375,2,0,EQ Lyn,wz
+v161038,0,all,True,True,4375,9,2,EQ Lyn,wz
+v161038,0,unguarded,True,True,4375,9,2,EQ Lyn,wz
+v161038,1,own,True,True,4356,0,0,EQ Lyn,wz
+v161038,1,all,True,True,4356,0,0,EQ Lyn,wz
+v161038,1,unguarded,True,True,4356,0,0,EQ Lyn,wz
+v161038,2,own,True,True,4381,0,0,EQ Lyn,wz
+v161038,2,all,True,True,4381,0,0,EQ Lyn,wz
+v161038,2,unguarded,True,True,4381,0,0,EQ Lyn,wz
+v161062,0,own,False,False,3611,0,0,KK Cnc,wz
+v161062,0,all,False,False,3611,0,0,KK Cnc,wz
+v161062,0,unguarded,False,False,3611,0,0,KK Cnc,wz
+v161062,1,own,True,True,3637,0,0,KK Cnc,wz
+v161062,1,all,True,True,3637,0,0,KK Cnc,wz
+v161062,1,unguarded,True,True,3637,0,0,KK Cnc,wz
+v161062,2,own,True,True,3635,0,0,KK Cnc,wz
+v161062,2,all,True,True,3635,0,0,KK Cnc,wz
+v161062,2,unguarded,True,True,3635,0,0,KK Cnc,wz
+v161083,0,own,False,True,3292,0,0,DY CMi,wz
+v161083,0,all,False,True,3292,0,0,DY CMi,wz
+v161083,0,unguarded,False,True,3292,0,0,DY CMi,wz
+v161083,1,own,True,True,3288,0,0,DY CMi,wz
+v161083,1,all,True,True,3288,0,0,DY CMi,wz
+v161083,1,unguarded,True,True,3288,0,0,DY CMi,wz
+v161083,2,own,True,True,3300,0,0,DY CMi,wz
+v161083,2,all,True,True,3300,0,0,DY CMi,wz
+v161083,2,unguarded,True,True,3300,0,0,DY CMi,wz
+v9246,0,own,True,True,3436,1,0,Z Cha,ordinary
+v9246,0,all,True,True,3436,94,12,Z Cha,ordinary
+v9246,0,unguarded,True,True,3436,94,12,Z Cha,ordinary
+v9246,1,own,True,True,3425,0,0,Z Cha,ordinary
+v9246,1,all,True,True,3425,0,0,Z Cha,ordinary
+v9246,1,unguarded,True,True,3425,0,0,Z Cha,ordinary
+v9246,2,own,True,True,3411,0,0,Z Cha,ordinary
+v9246,2,all,True,True,3411,0,0,Z Cha,ordinary
+v9246,2,unguarded,True,True,3411,0,0,Z Cha,ordinary
+v2214262,0,own,False,True,6259,0,0,ZTF20actzmzp,wz
+v2214262,0,all,False,True,6259,0,0,ZTF20actzmzp,wz
+v2214262,0,unguarded,False,True,6259,0,0,ZTF20actzmzp,wz
+v2214262,1,own,True,True,6243,0,0,ZTF20actzmzp,wz
+v2214262,1,all,True,True,6243,0,0,ZTF20actzmzp,wz
+v2214262,1,unguarded,True,True,6243,0,0,ZTF20actzmzp,wz
+v2214262,2,own,True,True,6267,0,0,ZTF20actzmzp,wz
+v2214262,2,all,True,True,6267,0,0,ZTF20actzmzp,wz
+v2214262,2,unguarded,True,True,6267,0,0,ZTF20actzmzp,wz
+v37125,0,own,True,True,4767,223,31,SU UMa,ordinary
+v37125,0,all,True,True,4767,223,31,SU UMa,ordinary
+v37125,0,unguarded,True,True,4767,223,31,SU UMa,ordinary
+v37125,1,own,True,True,4713,0,0,SU UMa,ordinary
+v37125,1,all,True,True,4713,0,0,SU UMa,ordinary
+v37125,1,unguarded,True,True,4713,0,0,SU UMa,ordinary
+v37125,2,own,True,True,4693,1,0,SU UMa,ordinary
+v37125,2,all,True,True,4693,1,0,SU UMa,ordinary
+v37125,2,unguarded,True,True,4693,1,0,SU UMa,ordinary
+v37207,0,own,True,True,4106,19,3,BZ UMa,ordinary
+v37207,0,all,True,True,4106,19,3,BZ UMa,ordinary
+v37207,0,unguarded,True,True,4106,19,3,BZ UMa,ordinary
+v37207,1,own,True,True,4097,0,0,BZ UMa,ordinary
+v37207,1,all,True,True,4097,0,0,BZ UMa,ordinary
+v37207,1,unguarded,True,True,4097,0,0,BZ UMa,ordinary
+v37207,2,own,True,True,4114,1,0,BZ UMa,ordinary
+v37207,2,all,True,True,4114,1,0,BZ UMa,ordinary
+v37207,2,unguarded,True,True,4114,1,0,BZ UMa,ordinary
+v37537,0,own,True,True,2059,52,8,CU Vel,ordinary
+v37537,0,all,True,True,2059,67,11,CU Vel,ordinary
+v37537,0,unguarded,True,True,2059,67,11,CU Vel,ordinary
+v37537,1,own,True,True,2057,0,0,CU Vel,ordinary
+v37537,1,all,True,True,2057,0,0,CU Vel,ordinary
+v37537,1,unguarded,True,True,2057,0,0,CU Vel,ordinary
+v37537,2,own,True,True,2078,1,0,CU Vel,ordinary
+v37537,2,all,True,True,2078,1,0,CU Vel,ordinary
+v37537,2,unguarded,True,True,2078,1,0,CU Vel,ordinary
+v4857,0,own,True,True,3761,417,65,YZ Cnc,ordinary
+v4857,0,all,True,True,3761,417,65,YZ Cnc,ordinary
+v4857,0,unguarded,True,True,3761,417,65,YZ Cnc,ordinary
+v4857,1,own,True,True,3650,0,0,YZ Cnc,ordinary
+v4857,1,all,True,True,3650,0,0,YZ Cnc,ordinary
+v4857,1,unguarded,True,True,3650,0,0,YZ Cnc,ordinary
+v4857,2,own,True,True,3663,0,0,YZ Cnc,ordinary
+v4857,2,all,True,True,3663,0,0,YZ Cnc,ordinary
+v4857,2,unguarded,True,True,3663,0,0,YZ Cnc,ordinary
+v6065,0,own,True,True,3354,40,9,OY Car,ordinary
+v6065,0,all,True,True,3354,87,14,OY Car,ordinary
+v6065,0,unguarded,True,True,3354,87,14,OY Car,ordinary
+v6065,1,own,True,True,3320,0,0,OY Car,ordinary
+v6065,1,all,True,True,3320,0,0,OY Car,ordinary
+v6065,1,unguarded,True,True,3320,0,0,OY Car,ordinary
+v6065,2,own,True,True,3330,0,0,OY Car,ordinary
+v6065,2,all,True,True,3330,1,0,OY Car,ordinary
+v6065,2,unguarded,True,True,3330,1,0,OY Car,ordinary
+v686889,0,own,False,True,1844,0,0,ASASSN-19hl,wz
+v686889,0,all,False,True,1844,0,0,ASASSN-19hl,wz
+v686889,0,unguarded,False,True,1844,0,0,ASASSN-19hl,wz
+v686889,1,own,True,True,1838,0,0,ASASSN-19hl,wz
+v686889,1,all,True,True,1838,1,0,ASASSN-19hl,wz
+v686889,1,unguarded,True,True,1838,1,0,ASASSN-19hl,wz
+v686889,2,own,True,True,1862,0,0,ASASSN-19hl,wz
+v686889,2,all,True,True,1862,0,0,ASASSN-19hl,wz
+v686889,2,unguarded,True,True,1862,0,0,ASASSN-19hl,wz
+v161077,0,own,False,True,1886,0,0,V0750 Hya,wz
+v161077,0,all,False,True,1886,0,0,V0750 Hya,wz
+v161077,0,unguarded,False,True,1886,0,0,V0750 Hya,wz
+v161077,1,own,True,True,1895,0,0,V0750 Hya,wz
+v161077,1,all,True,True,1895,0,0,V0750 Hya,wz
+v161077,1,unguarded,True,True,1895,0,0,V0750 Hya,wz
+v161077,2,own,True,True,1898,0,0,V0750 Hya,wz
+v161077,2,all,True,True,1898,0,0,V0750 Hya,wz
+v161077,2,unguarded,True,True,1898,0,0,V0750 Hya,wz
+v2215384,0,own,False,False,3525,0,0,TCP J10203579+3103424,wz
+v2215384,0,all,False,False,3525,0,0,TCP J10203579+3103424,wz
+v2215384,0,unguarded,False,False,3525,0,0,TCP J10203579+3103424,wz
+v2215384,1,own,True,True,3513,0,0,TCP J10203579+3103424,wz
+v2215384,1,all,True,True,3513,0,0,TCP J10203579+3103424,wz
+v2215384,1,unguarded,True,True,3513,0,0,TCP J10203579+3103424,wz
+v2215384,2,own,True,True,3513,0,0,TCP J10203579+3103424,wz
+v2215384,2,all,True,True,3513,0,0,TCP J10203579+3103424,wz
+v2215384,2,unguarded,True,True,3513,0,0,TCP J10203579+3103424,wz
+v226069,0,own,False,False,2377,0,0,V0748 Hya,wz
+v226069,0,all,False,False,2377,0,0,V0748 Hya,wz
+v226069,0,unguarded,False,False,2377,0,0,V0748 Hya,wz
+v226069,1,own,True,True,2377,0,0,V0748 Hya,wz
+v226069,1,all,True,True,2377,0,0,V0748 Hya,wz
+v226069,1,unguarded,True,True,2377,0,0,V0748 Hya,wz
+v226069,2,own,True,True,2377,0,0,V0748 Hya,wz
+v226069,2,all,True,True,2377,0,0,V0748 Hya,wz
+v226069,2,unguarded,True,True,2377,0,0,V0748 Hya,wz
+v239649,0,own,False,False,3127,0,0,V0357 Leo,wz
+v239649,0,all,False,False,3127,0,0,V0357 Leo,wz
+v239649,0,unguarded,False,False,3127,0,0,V0357 Leo,wz
+v239649,1,own,True,True,3127,0,0,V0357 Leo,wz
+v239649,1,all,True,True,3127,0,0,V0357 Leo,wz
+v239649,1,unguarded,True,True,3127,0,0,V0357 Leo,wz
+v239649,2,own,True,True,3136,0,0,V0357 Leo,wz
+v239649,2,all,True,True,3136,0,0,V0357 Leo,wz
+v239649,2,unguarded,True,True,3136,0,0,V0357 Leo,wz
+v621240,0,own,True,True,3978,0,0,SDSS J102905.24+485515.2,wz
+v621240,0,all,True,True,3978,7,1,SDSS J102905.24+485515.2,wz
+v621240,0,unguarded,True,True,3978,7,1,SDSS J102905.24+485515.2,wz
+v621240,1,own,True,True,3973,0,0,SDSS J102905.24+485515.2,wz
+v621240,1,all,True,True,3973,0,0,SDSS J102905.24+485515.2,wz
+v621240,1,unguarded,True,True,3973,0,0,SDSS J102905.24+485515.2,wz
+v621240,2,own,True,True,3981,1,0,SDSS J102905.24+485515.2,wz
+v621240,2,all,True,True,3981,1,0,SDSS J102905.24+485515.2,wz
+v621240,2,unguarded,True,True,3981,1,0,SDSS J102905.24+485515.2,wz
+v7733,0,own,True,True,1928,48,7,V0436 Cen,ordinary
+v7733,0,all,True,True,1928,48,7,V0436 Cen,ordinary
+v7733,0,unguarded,True,True,1928,48,7,V0436 Cen,ordinary
+v7733,1,own,True,True,1923,0,0,V0436 Cen,ordinary
+v7733,1,all,True,True,1923,0,0,V0436 Cen,ordinary
+v7733,1,unguarded,True,True,1923,0,0,V0436 Cen,ordinary
+v7733,2,own,True,True,1918,0,0,V0436 Cen,ordinary
+v7733,2,all,True,True,1918,0,0,V0436 Cen,ordinary
+v7733,2,unguarded,True,True,1918,0,0,V0436 Cen,ordinary
+v7739,0,own,True,True,2009,145,21,V0442 Cen,ordinary
+v7739,0,all,True,True,2009,145,21,V0442 Cen,ordinary
+v7739,0,unguarded,True,True,2009,145,21,V0442 Cen,ordinary
+v7739,1,own,True,True,1964,0,0,V0442 Cen,ordinary
+v7739,1,all,True,True,1964,0,0,V0442 Cen,ordinary
+v7739,1,unguarded,True,True,1964,0,0,V0442 Cen,ordinary
+v7739,2,own,True,True,1983,0,0,V0442 Cen,ordinary
+v7739,2,all,True,True,1983,0,0,V0442 Cen,ordinary
+v7739,2,unguarded,True,True,1983,0,0,V0442 Cen,ordinary
+v1540283,0,own,False,True,1684,0,0,ASASSN-20aj,wz
+v1540283,0,all,False,True,1684,7,2,ASASSN-20aj,wz
+v1540283,0,unguarded,False,True,1684,7,2,ASASSN-20aj,wz
+v1540283,1,own,True,True,1757,0,0,ASASSN-20aj,wz
+v1540283,1,all,True,True,1757,0,0,ASASSN-20aj,wz
+v1540283,1,unguarded,True,True,1757,0,0,ASASSN-20aj,wz
+v1540283,2,own,True,True,1677,0,0,ASASSN-20aj,wz
+v1540283,2,all,True,True,1677,0,0,ASASSN-20aj,wz
+v1540283,2,unguarded,True,True,1677,0,0,ASASSN-20aj,wz
+v297179,0,own,True,True,1675,1,0,V0754 Hya,wz
+v297179,0,all,True,True,1675,1,0,V0754 Hya,wz
+v297179,0,unguarded,True,True,1675,1,0,V0754 Hya,wz
+v297179,1,own,True,True,1657,0,0,V0754 Hya,wz
+v297179,1,all,True,True,1657,0,0,V0754 Hya,wz
+v297179,1,unguarded,True,True,1657,0,0,V0754 Hya,wz
+v297179,2,own,True,True,1681,0,0,V0754 Hya,wz
+v297179,2,all,True,True,1681,0,0,V0754 Hya,wz
+v297179,2,unguarded,True,True,1681,0,0,V0754 Hya,wz
+v37838,0,own,True,True,2948,186,32,TW Vir,ordinary
+v37838,0,all,True,True,2948,186,32,TW Vir,ordinary
+v37838,0,unguarded,True,True,2948,186,32,TW Vir,ordinary
+v37838,1,own,True,True,2939,0,0,TW Vir,ordinary
+v37838,1,all,True,True,2939,0,0,TW Vir,ordinary
+v37838,1,unguarded,True,True,2939,0,0,TW Vir,ordinary
+v37838,2,own,True,True,2941,1,0,TW Vir,ordinary
+v37838,2,all,True,True,2941,1,0,TW Vir,ordinary
+v37838,2,unguarded,True,True,2941,1,0,TW Vir,ordinary
+v400053,0,own,False,False,3087,0,0,V0745 Vir,wz
+v400053,0,all,False,False,3087,0,0,V0745 Vir,wz
+v400053,0,unguarded,False,False,3087,0,0,V0745 Vir,wz
+v400053,1,own,True,True,3080,0,0,V0745 Vir,wz
+v400053,1,all,True,True,3080,0,0,V0745 Vir,wz
+v400053,1,unguarded,True,True,3080,0,0,V0745 Vir,wz
+v400053,2,own,True,True,3080,0,0,V0745 Vir,wz
+v400053,2,all,True,True,3080,0,0,V0745 Vir,wz
+v400053,2,unguarded,True,True,3080,0,0,V0745 Vir,wz
+v611963,0,own,False,False,3101,0,0,ASASSN-18fk,wz
+v611963,0,all,False,False,3101,0,0,ASASSN-18fk,wz
+v611963,0,unguarded,False,False,3101,0,0,ASASSN-18fk,wz
+v611963,1,own,True,True,3101,0,0,ASASSN-18fk,wz
+v611963,1,all,True,True,3101,0,0,ASASSN-18fk,wz
+v611963,1,unguarded,True,True,3101,0,0,ASASSN-18fk,wz
+v611963,2,own,True,True,3101,0,0,ASASSN-18fk,wz
+v611963,2,all,True,True,3101,0,0,ASASSN-18fk,wz
+v611963,2,unguarded,True,True,3101,0,0,ASASSN-18fk,wz
+v621732,0,own,False,False,2580,0,0,ASASSN-18oj,wz
+v621732,0,all,False,False,2580,0,0,ASASSN-18oj,wz
+v621732,0,unguarded,False,False,2580,0,0,ASASSN-18oj,wz
+v621732,1,own,True,True,2585,0,0,ASASSN-18oj,wz
+v621732,1,all,True,True,2585,0,0,ASASSN-18oj,wz
+v621732,1,unguarded,True,True,2585,0,0,ASASSN-18oj,wz
+v621732,2,own,True,True,2583,0,0,ASASSN-18oj,wz
+v621732,2,all,True,True,2583,0,0,ASASSN-18oj,wz
+v621732,2,unguarded,True,True,2583,0,0,ASASSN-18oj,wz
+v8337,0,own,True,True,3501,29,2,V1040 Cen,ordinary
+v8337,0,all,True,True,3501,29,2,V1040 Cen,ordinary
+v8337,0,unguarded,True,True,3501,29,2,V1040 Cen,ordinary
+v8337,1,own,True,True,3494,0,0,V1040 Cen,ordinary
+v8337,1,all,True,True,3494,0,0,V1040 Cen,ordinary
+v8337,1,unguarded,True,True,3494,0,0,V1040 Cen,ordinary
+v8337,2,own,True,True,3482,0,0,V1040 Cen,ordinary
+v8337,2,all,True,True,3482,0,0,V1040 Cen,ordinary
+v8337,2,unguarded,True,True,3482,0,0,V1040 Cen,ordinary
+v132632,0,own,False,True,4385,0,0,V0451 Boo,wz
+v132632,0,all,False,True,4385,1,0,V0451 Boo,wz
+v132632,0,unguarded,False,True,4385,1,0,V0451 Boo,wz
+v132632,1,own,True,True,4378,0,0,V0451 Boo,wz
+v132632,1,all,True,True,4378,0,0,V0451 Boo,wz
+v132632,1,unguarded,True,True,4378,0,0,V0451 Boo,wz
+v132632,2,own,True,True,4378,0,0,V0451 Boo,wz
+v132632,2,all,True,True,4378,0,0,V0451 Boo,wz
+v132632,2,unguarded,True,True,4378,0,0,V0451 Boo,wz
+v2222703,0,own,False,True,3607,0,0,ASASSN-21iy,ordinary
+v2222703,0,all,False,True,3607,5,1,ASASSN-21iy,ordinary
+v2222703,0,unguarded,False,True,3607,5,1,ASASSN-21iy,ordinary
+v2222703,1,own,True,True,3577,0,0,ASASSN-21iy,ordinary
+v2222703,1,all,True,True,3577,0,0,ASASSN-21iy,ordinary
+v2222703,1,unguarded,True,True,3577,0,0,ASASSN-21iy,ordinary
+v2222703,2,own,True,True,3599,0,0,ASASSN-21iy,ordinary
+v2222703,2,all,True,True,3599,0,0,ASASSN-21iy,ordinary
+v2222703,2,unguarded,True,True,3599,0,0,ASASSN-21iy,ordinary
+v2227374,0,own,False,False,3894,0,0,TCP J14225968+4122545,wz
+v2227374,0,all,False,False,3894,0,0,TCP J14225968+4122545,wz
+v2227374,0,unguarded,False,False,3894,0,0,TCP J14225968+4122545,wz
+v2227374,1,own,True,True,3894,0,0,TCP J14225968+4122545,wz
+v2227374,1,all,True,True,3894,0,0,TCP J14225968+4122545,wz
+v2227374,1,unguarded,True,True,3894,0,0,TCP J14225968+4122545,wz
+v2227374,2,own,True,True,3894,0,0,TCP J14225968+4122545,wz
+v2227374,2,all,True,True,3894,0,0,TCP J14225968+4122545,wz
+v2227374,2,unguarded,True,True,3894,0,0,TCP J14225968+4122545,wz
+v2228268,0,own,True,True,1949,2,0,ASASSN-22jz,wz
+v2228268,0,all,True,True,1949,2,0,ASASSN-22jz,wz
+v2228268,0,unguarded,True,True,1949,2,0,ASASSN-22jz,wz
+v2228268,1,own,True,True,1939,1,0,ASASSN-22jz,wz
+v2228268,1,all,True,True,1939,1,0,ASASSN-22jz,wz
+v2228268,1,unguarded,True,True,1939,1,0,ASASSN-22jz,wz
+v2228268,2,own,True,True,1937,0,0,ASASSN-22jz,wz
+v2228268,2,all,True,True,1937,0,0,ASASSN-22jz,wz
+v2228268,2,unguarded,True,True,1937,0,0,ASASSN-22jz,wz
+v469733,0,own,False,True,1923,0,0,ASASSN-16bh,wz
+v469733,0,all,False,True,1923,1,0,ASASSN-16bh,wz
+v469733,0,unguarded,False,True,1923,1,0,ASASSN-16bh,wz
+v469733,1,own,True,True,1878,0,0,ASASSN-16bh,wz
+v469733,1,all,True,True,1878,0,0,ASASSN-16bh,wz
+v469733,1,unguarded,True,True,1878,0,0,ASASSN-16bh,wz
+v469733,2,own,True,True,1920,0,0,ASASSN-16bh,wz
+v469733,2,all,True,True,1920,0,0,ASASSN-16bh,wz
+v469733,2,unguarded,True,True,1920,0,0,ASASSN-16bh,wz
+v623474,0,own,True,True,1799,9,2,ASASSN-18su,ordinary
+v623474,0,all,True,True,1799,9,2,ASASSN-18su,ordinary
+v623474,0,unguarded,True,True,1799,9,2,ASASSN-18su,ordinary
+v623474,1,own,True,True,1799,0,0,ASASSN-18su,ordinary
+v623474,1,all,True,True,1799,0,0,ASASSN-18su,ordinary
+v623474,1,unguarded,True,True,1799,0,0,ASASSN-18su,ordinary
+v623474,2,own,True,True,1896,0,0,ASASSN-18su,ordinary
+v623474,2,all,True,True,1896,0,0,ASASSN-18su,ordinary
+v623474,2,unguarded,True,True,1896,0,0,ASASSN-18su,ordinary
+v7396,0,own,True,True,3148,49,7,BV Cen,ordinary
+v7396,0,all,True,True,3148,49,7,BV Cen,ordinary
+v7396,0,unguarded,True,True,3148,49,7,BV Cen,ordinary
+v7396,1,own,True,True,3164,0,0,BV Cen,ordinary
+v7396,1,all,True,True,3164,0,0,BV Cen,ordinary
+v7396,1,unguarded,True,True,3164,0,0,BV Cen,ordinary
+v7396,2,own,True,True,3165,0,0,BV Cen,ordinary
+v7396,2,all,True,True,3165,0,0,BV Cen,ordinary
+v7396,2,unguarded,True,True,3165,0,0,BV Cen,ordinary
+v132663,0,own,False,False,4197,0,0,SDSS J145758.21+514807.9,wz
+v132663,0,all,False,False,4197,0,0,SDSS J145758.21+514807.9,wz
+v132663,0,unguarded,False,False,4197,0,0,SDSS J145758.21+514807.9,wz
+v132663,1,own,True,True,4197,0,0,SDSS J145758.21+514807.9,wz
+v132663,1,all,True,True,4197,0,0,SDSS J145758.21+514807.9,wz
+v132663,1,unguarded,True,True,4197,0,0,SDSS J145758.21+514807.9,wz
+v132663,2,own,True,True,4197,0,0,SDSS J145758.21+514807.9,wz
+v132663,2,all,True,True,4197,0,0,SDSS J145758.21+514807.9,wz
+v132663,2,unguarded,True,True,4197,0,0,SDSS J145758.21+514807.9,wz
+v132667,0,own,True,True,4244,0,0,OV Boo,wz
+v132667,0,all,True,True,4244,0,0,OV Boo,wz
+v132667,0,unguarded,True,True,4244,0,0,OV Boo,wz
+v132667,1,own,True,True,4240,0,0,OV Boo,wz
+v132667,1,all,True,True,4240,0,0,OV Boo,wz
+v132667,1,unguarded,True,True,4240,0,0,OV Boo,wz
+v132667,2,own,True,True,4234,0,0,OV Boo,wz
+v132667,2,all,True,True,4234,0,0,OV Boo,wz
+v132667,2,unguarded,True,True,4234,0,0,OV Boo,wz
+v132688,0,own,True,True,3240,1,0,QZ Lib,wz
+v132688,0,all,True,True,3240,1,0,QZ Lib,wz
+v132688,0,unguarded,True,True,3240,1,0,QZ Lib,wz
+v132688,1,own,True,True,3248,0,0,QZ Lib,wz
+v132688,1,all,True,True,3248,0,0,QZ Lib,wz
+v132688,1,unguarded,True,True,3248,0,0,QZ Lib,wz
+v132688,2,own,True,True,3238,0,0,QZ Lib,wz
+v132688,2,all,True,True,3238,0,0,QZ Lib,wz
+v132688,2,unguarded,True,True,3238,0,0,QZ Lib,wz
+v185661,0,own,False,False,3711,0,0,V1675 Her,wz
+v185661,0,all,False,False,3711,0,0,V1675 Her,wz
+v185661,0,unguarded,False,False,3711,0,0,V1675 Her,wz
+v185661,1,own,True,True,3711,0,0,V1675 Her,wz
+v185661,1,all,True,True,3711,0,0,V1675 Her,wz
+v185661,1,unguarded,True,True,3711,0,0,V1675 Her,wz
+v185661,2,own,True,True,3711,0,0,V1675 Her,wz
+v185661,2,all,True,True,3711,0,0,V1675 Her,wz
+v185661,2,unguarded,True,True,3711,0,0,V1675 Her,wz
+v36818,0,own,True,True,2761,0,0,EK TrA,ordinary
+v36818,0,all,True,True,2761,51,9,EK TrA,ordinary
+v36818,0,unguarded,True,True,2761,51,11,EK TrA,ordinary
+v36818,1,own,True,True,2756,0,0,EK TrA,ordinary
+v36818,1,all,True,True,2756,0,0,EK TrA,ordinary
+v36818,1,unguarded,True,True,2756,0,0,EK TrA,ordinary
+v36818,2,own,True,True,2729,0,0,EK TrA,ordinary
+v36818,2,all,True,True,2729,0,0,EK TrA,ordinary
+v36818,2,unguarded,True,True,2729,0,0,EK TrA,ordinary
+v687455,0,own,True,True,3174,0,0,ASASSN-19ko,wz
+v687455,0,all,True,True,3174,0,0,ASASSN-19ko,wz
+v687455,0,unguarded,True,True,3174,0,0,ASASSN-19ko,wz
+v687455,1,own,True,True,2998,0,0,ASASSN-19ko,wz
+v687455,1,all,True,True,2998,0,0,ASASSN-19ko,wz
+v687455,1,unguarded,True,True,2998,0,0,ASASSN-19ko,wz
+v687455,2,own,True,True,2958,0,0,ASASSN-19ko,wz
+v687455,2,all,True,True,2958,0,0,ASASSN-19ko,wz
+v687455,2,unguarded,True,True,2958,0,0,ASASSN-19ko,wz
+v844362,0,own,True,True,2506,1,0,Gaia J154008.28-392917.6,wz
+v844362,0,all,True,True,2506,1,0,Gaia J154008.28-392917.6,wz
+v844362,0,unguarded,True,True,2506,1,0,Gaia J154008.28-392917.6,wz
+v844362,1,own,True,True,2513,0,0,Gaia J154008.28-392917.6,wz
+v844362,1,all,True,True,2513,0,0,Gaia J154008.28-392917.6,wz
+v844362,1,unguarded,True,True,2513,3,0,Gaia J154008.28-392917.6,wz
+v844362,2,own,True,True,2535,0,0,Gaia J154008.28-392917.6,wz
+v844362,2,all,True,True,2535,0,0,Gaia J154008.28-392917.6,wz
+v844362,2,unguarded,True,True,2535,0,0,Gaia J154008.28-392917.6,wz
+v10867693,0,own,False,True,3430,0,0,TCP J16271026-1030020,wz
+v10867693,0,all,False,True,3430,0,0,TCP J16271026-1030020,wz
+v10867693,0,unguarded,False,True,3430,0,0,TCP J16271026-1030020,wz
+v10867693,1,own,True,True,3440,0,0,TCP J16271026-1030020,wz
+v10867693,1,all,True,True,3440,0,0,TCP J16271026-1030020,wz
+v10867693,1,unguarded,True,True,3440,0,0,TCP J16271026-1030020,wz
+v10867693,2,own,True,True,3427,0,0,TCP J16271026-1030020,wz
+v10867693,2,all,True,True,3427,0,0,TCP J16271026-1030020,wz
+v10867693,2,unguarded,True,True,3427,0,0,TCP J16271026-1030020,wz
+v10868349,0,own,False,True,3913,0,0,TCP J16425922+2621020,wz
+v10868349,0,all,False,True,3913,0,0,TCP J16425922+2621020,wz
+v10868349,0,unguarded,False,True,3913,0,0,TCP J16425922+2621020,wz
+v10868349,1,own,True,True,3912,0,0,TCP J16425922+2621020,wz
+v10868349,1,all,True,True,3912,0,0,TCP J16425922+2621020,wz
+v10868349,1,unguarded,True,True,3912,0,0,TCP J16425922+2621020,wz
+v10868349,2,own,True,True,3907,0,0,TCP J16425922+2621020,wz
+v10868349,2,all,True,True,3907,0,0,TCP J16425922+2621020,wz
+v10868349,2,unguarded,True,True,3907,0,0,TCP J16425922+2621020,wz
+v2387495,0,own,True,True,3287,0,0,TCP J17294472-4236232,wz
+v2387495,0,all,True,True,3287,0,0,TCP J17294472-4236232,wz
+v2387495,0,unguarded,True,True,3287,0,0,TCP J17294472-4236232,wz
+v2387495,1,own,True,True,3218,0,0,TCP J17294472-4236232,wz
+v2387495,1,all,True,True,3218,0,0,TCP J17294472-4236232,wz
+v2387495,1,unguarded,True,True,3218,0,0,TCP J17294472-4236232,wz
+v2387495,2,own,True,True,3262,2,0,TCP J17294472-4236232,wz
+v2387495,2,all,True,True,3262,2,0,TCP J17294472-4236232,wz
+v2387495,2,unguarded,True,True,3262,2,0,TCP J17294472-4236232,wz
+v2387708,0,own,False,True,7861,0,0,TCP J16420534+8156125,wz
+v2387708,0,all,False,True,7861,0,0,TCP J16420534+8156125,wz
+v2387708,0,unguarded,False,True,7861,0,0,TCP J16420534+8156125,wz
+v2387708,1,own,True,True,8065,0,0,TCP J16420534+8156125,wz
+v2387708,1,all,True,True,8065,0,0,TCP J16420534+8156125,wz
+v2387708,1,unguarded,True,True,8065,0,0,TCP J16420534+8156125,wz
+v2387708,2,own,True,True,7824,0,0,TCP J16420534+8156125,wz
+v2387708,2,all,True,True,7824,0,0,TCP J16420534+8156125,wz
+v2387708,2,unguarded,True,True,7824,0,0,TCP J16420534+8156125,wz
+v360132,0,own,True,True,2774,0,0,V4341 Oph,wz
+v360132,0,all,True,True,2774,0,0,V4341 Oph,wz
+v360132,0,unguarded,True,True,2774,0,0,V4341 Oph,wz
+v360132,1,own,True,True,2779,0,0,V4341 Oph,wz
+v360132,1,all,True,True,2779,1,0,V4341 Oph,wz
+v360132,1,unguarded,True,True,2779,1,0,V4341 Oph,wz
+v360132,2,own,True,True,2938,0,0,V4341 Oph,wz
+v360132,2,all,True,True,2938,0,0,V4341 Oph,wz
+v360132,2,unguarded,True,True,2938,0,0,V4341 Oph,wz
+v398726,0,own,False,True,4390,0,0,V4344 Oph,wz
+v398726,0,all,False,True,4390,0,0,V4344 Oph,wz
+v398726,0,unguarded,False,True,4390,0,0,V4344 Oph,wz
+v398726,1,own,True,True,4433,0,0,V4344 Oph,wz
+v398726,1,all,True,True,4433,0,0,V4344 Oph,wz
+v398726,1,unguarded,True,True,4433,0,0,V4344 Oph,wz
+v398726,2,own,True,True,4344,0,0,V4344 Oph,wz
+v398726,2,all,True,True,4344,1,0,V4344 Oph,wz
+v398726,2,unguarded,True,True,4344,1,0,V4344 Oph,wz
+v838089,0,own,True,True,3986,0,0,PNV J16271698+0405590,wz
+v838089,0,all,True,True,3986,0,0,PNV J16271698+0405590,wz
+v838089,0,unguarded,True,True,3986,0,0,PNV J16271698+0405590,wz
+v838089,1,own,True,True,3984,0,0,PNV J16271698+0405590,wz
+v838089,1,all,True,True,3984,0,0,PNV J16271698+0405590,wz
+v838089,1,unguarded,True,True,3984,0,0,PNV J16271698+0405590,wz
+v838089,2,own,True,True,3994,0,0,PNV J16271698+0405590,wz
+v838089,2,all,True,True,3994,0,0,PNV J16271698+0405590,wz
+v838089,2,unguarded,True,True,3994,0,0,PNV J16271698+0405590,wz
+v15127,0,own,False,True,4964,0,0,PR Her,wz
+v15127,0,all,False,True,4964,0,0,PR Her,wz
+v15127,0,unguarded,False,True,4964,0,0,PR Her,wz
+v15127,1,own,True,True,4938,0,0,PR Her,wz
+v15127,1,all,True,True,4938,0,0,PR Her,wz
+v15127,1,unguarded,True,True,4938,0,0,PR Her,wz
+v15127,2,own,True,True,4972,0,0,PR Her,wz
+v15127,2,all,True,True,4972,0,0,PR Her,wz
+v15127,2,unguarded,True,True,4972,0,0,PR Her,wz
+v1545625,0,own,True,True,3336,0,0,ASASSN-20ge,wz
+v1545625,0,all,True,True,3336,1,0,ASASSN-20ge,wz
+v1545625,0,unguarded,True,True,3336,1,0,ASASSN-20ge,wz
+v1545625,1,own,True,True,3325,0,0,ASASSN-20ge,wz
+v1545625,1,all,True,True,3325,0,0,ASASSN-20ge,wz
+v1545625,1,unguarded,True,True,3325,0,0,ASASSN-20ge,wz
+v1545625,2,own,True,True,3337,0,0,ASASSN-20ge,wz
+v1545625,2,all,True,True,3337,0,0,ASASSN-20ge,wz
+v1545625,2,unguarded,True,True,3337,0,0,ASASSN-20ge,wz
+v2390662,0,own,False,True,4892,0,0,TCP J17374270+4915116,wz
+v2390662,0,all,False,True,4892,0,0,TCP J17374270+4915116,wz
+v2390662,0,unguarded,False,True,4892,0,0,TCP J17374270+4915116,wz
+v2390662,1,own,True,True,4879,0,0,TCP J17374270+4915116,wz
+v2390662,1,all,True,True,4879,0,0,TCP J17374270+4915116,wz
+v2390662,1,unguarded,True,True,4879,0,0,TCP J17374270+4915116,wz
+v2390662,2,own,True,True,4872,0,0,TCP J17374270+4915116,wz
+v2390662,2,all,True,True,4872,0,0,TCP J17374270+4915116,wz
+v2390662,2,unguarded,True,True,4872,0,0,TCP J17374270+4915116,wz
+v2876,0,own,True,True,3693,13,2,AT Ara,ordinary
+v2876,0,all,True,True,3693,213,30,AT Ara,ordinary
+v2876,0,unguarded,True,True,3693,213,30,AT Ara,ordinary
+v2876,1,own,True,True,3687,0,0,AT Ara,ordinary
+v2876,1,all,True,True,3687,1,0,AT Ara,ordinary
+v2876,1,unguarded,True,True,3687,1,0,AT Ara,ordinary
+v2876,2,own,True,True,3699,0,0,AT Ara,ordinary
+v2876,2,all,True,True,3699,0,0,AT Ara,ordinary
+v2876,2,unguarded,True,True,3699,0,0,AT Ara,ordinary
+v304995,0,own,False,False,4917,0,0,V1679 Her,wz
+v304995,0,all,False,False,4917,0,0,V1679 Her,wz
+v304995,0,unguarded,False,False,4917,0,0,V1679 Her,wz
+v304995,1,own,True,True,4942,0,0,V1679 Her,wz
+v304995,1,all,True,True,4942,0,0,V1679 Her,wz
+v304995,1,unguarded,True,True,4942,0,0,V1679 Her,wz
+v304995,2,own,True,True,4917,0,0,V1679 Her,wz
+v304995,2,all,True,True,4917,0,0,V1679 Her,wz
+v304995,2,unguarded,True,True,4917,0,0,V1679 Her,wz
+v360125,0,own,True,True,4598,0,0,V1683 Her,wz
+v360125,0,all,True,True,4598,0,0,V1683 Her,wz
+v360125,0,unguarded,True,True,4598,0,0,V1683 Her,wz
+v360125,1,own,True,True,4620,0,0,V1683 Her,wz
+v360125,1,all,True,True,4620,0,0,V1683 Her,wz
+v360125,1,unguarded,True,True,4620,0,0,V1683 Her,wz
+v360125,2,own,True,True,4594,0,0,V1683 Her,wz
+v360125,2,all,True,True,4594,0,0,V1683 Her,wz
+v360125,2,unguarded,True,True,4594,0,0,V1683 Her,wz
+v398871,0,own,True,True,4768,1,0,V0602 Dra,wz
+v398871,0,all,True,True,4768,1,0,V0602 Dra,wz
+v398871,0,unguarded,True,True,4768,1,0,V0602 Dra,wz
+v398871,1,own,True,True,4731,0,0,V0602 Dra,wz
+v398871,1,all,True,True,4731,0,0,V0602 Dra,wz
+v398871,1,unguarded,True,True,4731,0,0,V0602 Dra,wz
+v398871,2,own,True,True,4752,0,0,V0602 Dra,wz
+v398871,2,all,True,True,4752,0,0,V0602 Dra,wz
+v398871,2,unguarded,True,True,4752,0,0,V0602 Dra,wz
+v137330,0,own,True,True,4215,116,12,DT Oct,ordinary
+v137330,0,all,True,True,4215,116,12,DT Oct,ordinary
+v137330,0,unguarded,True,True,4215,116,12,DT Oct,ordinary
+v137330,1,own,True,True,4189,0,0,DT Oct,ordinary
+v137330,1,all,True,True,4189,0,0,DT Oct,ordinary
+v137330,1,unguarded,True,True,4189,0,0,DT Oct,ordinary
+v137330,2,own,True,True,4182,1,0,DT Oct,ordinary
+v137330,2,all,True,True,4182,1,0,DT Oct,ordinary
+v137330,2,unguarded,True,True,4182,1,0,DT Oct,ordinary
+v270236,0,own,False,True,5233,0,0,V0529 Dra,wz
+v270236,0,all,False,True,5233,0,0,V0529 Dra,wz
+v270236,0,unguarded,False,True,5233,0,0,V0529 Dra,wz
+v270236,1,own,True,True,5226,0,0,V0529 Dra,wz
+v270236,1,all,True,True,5226,0,0,V0529 Dra,wz
+v270236,1,unguarded,True,True,5226,0,0,V0529 Dra,wz
+v270236,2,own,True,True,5216,0,0,V0529 Dra,wz
+v270236,2,all,True,True,5216,0,0,V0529 Dra,wz
+v270236,2,unguarded,True,True,5216,0,0,V0529 Dra,wz
+v28222,0,own,True,True,2456,0,0,V0522 Sgr,wz
+v28222,0,all,True,True,2456,0,0,V0522 Sgr,wz
+v28222,0,unguarded,True,True,2456,0,0,V0522 Sgr,wz
+v28222,1,own,True,True,2480,0,0,V0522 Sgr,wz
+v28222,1,all,True,True,2480,0,0,V0522 Sgr,wz
+v28222,1,unguarded,True,True,2480,1,0,V0522 Sgr,wz
+v28222,2,own,True,True,2338,0,0,V0522 Sgr,wz
+v28222,2,all,True,True,2338,0,0,V0522 Sgr,wz
+v28222,2,unguarded,True,True,2338,0,0,V0522 Sgr,wz
+v399773,0,own,True,True,5859,0,0,V0906 Lyr,wz
+v399773,0,all,True,True,5859,1,0,V0906 Lyr,wz
+v399773,0,unguarded,True,True,5859,1,0,V0906 Lyr,wz
+v399773,1,own,True,True,5862,1,0,V0906 Lyr,wz
+v399773,1,all,True,True,5862,1,0,V0906 Lyr,wz
+v399773,1,unguarded,True,True,5862,1,0,V0906 Lyr,wz
+v399773,2,own,True,True,5853,0,0,V0906 Lyr,wz
+v399773,2,all,True,True,5853,0,0,V0906 Lyr,wz
+v399773,2,unguarded,True,True,5853,0,0,V0906 Lyr,wz
+v409597,0,own,False,True,5111,0,0,ASASSN-15ni,wz
+v409597,0,all,False,True,5111,0,0,ASASSN-15ni,wz
+v409597,0,unguarded,False,True,5111,0,0,ASASSN-15ni,wz
+v409597,1,own,True,True,4976,0,0,ASASSN-15ni,wz
+v409597,1,all,True,True,4976,0,0,ASASSN-15ni,wz
+v409597,1,unguarded,True,True,4976,0,0,ASASSN-15ni,wz
+v409597,2,own,True,True,4972,0,0,ASASSN-15ni,wz
+v409597,2,all,True,True,4972,0,0,ASASSN-15ni,wz
+v409597,2,unguarded,True,True,4972,0,0,ASASSN-15ni,wz
+v477972,0,own,False,True,4616,0,0,TCP J18154219+3515598,wz
+v477972,0,all,False,True,4616,1,0,TCP J18154219+3515598,wz
+v477972,0,unguarded,False,True,4616,1,0,TCP J18154219+3515598,wz
+v477972,1,own,True,True,4735,0,0,TCP J18154219+3515598,wz
+v477972,1,all,True,True,4735,0,0,TCP J18154219+3515598,wz
+v477972,1,unguarded,True,True,4735,0,0,TCP J18154219+3515598,wz
+v477972,2,own,True,True,4494,0,0,TCP J18154219+3515598,wz
+v477972,2,all,True,True,4494,0,0,TCP J18154219+3515598,wz
+v477972,2,unguarded,True,True,4494,0,0,TCP J18154219+3515598,wz
+v612204,0,own,False,True,3134,0,0,ASASSN-18ix,wz
+v612204,0,all,False,True,3134,0,0,ASASSN-18ix,wz
+v612204,0,unguarded,False,True,3134,0,0,ASASSN-18ix,wz
+v612204,1,own,True,True,3141,0,0,ASASSN-18ix,wz
+v612204,1,all,True,True,3141,0,0,ASASSN-18ix,wz
+v612204,1,unguarded,True,True,3141,0,0,ASASSN-18ix,wz
+v612204,2,own,True,True,3147,0,0,ASASSN-18ix,wz
+v612204,2,all,True,True,3147,0,0,ASASSN-18ix,wz
+v612204,2,unguarded,True,True,3147,0,0,ASASSN-18ix,wz
+v11088,0,own,True,True,6724,11,3,EY Cyg,ordinary
+v11088,0,all,True,True,6724,11,3,EY Cyg,ordinary
+v11088,0,unguarded,True,True,6724,11,3,EY Cyg,ordinary
+v11088,1,own,True,True,6690,2,0,EY Cyg,ordinary
+v11088,1,all,True,True,6690,2,0,EY Cyg,ordinary
+v11088,1,unguarded,True,True,6690,2,0,EY Cyg,ordinary
+v11088,2,own,True,True,6714,0,0,EY Cyg,ordinary
+v11088,2,all,True,True,6714,0,0,EY Cyg,ordinary
+v11088,2,unguarded,True,True,6714,0,0,EY Cyg,ordinary
+v1173,0,own,True,True,4133,111,18,UU Aql,ordinary
+v1173,0,all,True,True,4133,209,38,UU Aql,ordinary
+v1173,0,unguarded,True,True,4133,209,38,UU Aql,ordinary
+v1173,1,own,True,True,4101,0,0,UU Aql,ordinary
+v1173,1,all,True,True,4101,0,0,UU Aql,ordinary
+v1173,1,unguarded,True,True,4101,0,0,UU Aql,ordinary
+v1173,2,own,True,True,4116,0,0,UU Aql,ordinary
+v1173,2,all,True,True,4116,1,0,UU Aql,ordinary
+v1173,2,unguarded,True,True,4116,1,0,UU Aql,ordinary
+v1396,0,own,True,True,5688,3,0,KX Aql,ordinary
+v1396,0,all,True,True,5688,4,0,KX Aql,ordinary
+v1396,0,unguarded,True,True,5688,4,0,KX Aql,ordinary
+v1396,1,own,True,True,5681,0,0,KX Aql,ordinary
+v1396,1,all,True,True,5681,0,0,KX Aql,ordinary
+v1396,1,unguarded,True,True,5681,0,0,KX Aql,ordinary
+v1396,2,own,True,True,5780,0,0,KX Aql,ordinary
+v1396,2,all,True,True,5780,0,0,KX Aql,ordinary
+v1396,2,unguarded,True,True,5780,0,0,KX Aql,ordinary
+v2344687,0,own,False,True,5888,0,0,ASASSN-22lk,wz
+v2344687,0,all,False,True,5888,0,0,ASASSN-22lk,wz
+v2344687,0,unguarded,False,True,5888,0,0,ASASSN-22lk,wz
+v2344687,1,own,True,True,6084,0,0,ASASSN-22lk,wz
+v2344687,1,all,True,True,6084,0,0,ASASSN-22lk,wz
+v2344687,1,unguarded,True,True,6084,0,0,ASASSN-22lk,wz
+v2344687,2,own,True,True,5878,0,0,ASASSN-22lk,wz
+v2344687,2,all,True,True,5878,0,0,ASASSN-22lk,wz
+v2344687,2,unguarded,True,True,5878,0,0,ASASSN-22lk,wz
+v2387690,0,own,False,True,2761,0,0,PNV J19030433-3102187,wz
+v2387690,0,all,False,True,2761,0,0,PNV J19030433-3102187,wz
+v2387690,0,unguarded,False,True,2761,0,0,PNV J19030433-3102187,wz
+v2387690,1,own,True,True,2751,0,0,PNV J19030433-3102187,wz
+v2387690,1,all,True,True,2751,0,0,PNV J19030433-3102187,wz
+v2387690,1,unguarded,True,True,2751,0,0,PNV J19030433-3102187,wz
+v2387690,2,own,True,True,2737,0,0,PNV J19030433-3102187,wz
+v2387690,2,all,True,True,2737,0,0,PNV J19030433-3102187,wz
+v2387690,2,unguarded,True,True,2737,0,0,PNV J19030433-3102187,wz
+v554635,0,own,True,True,3077,0,0,PNV J19321040-2052505,ordinary
+v554635,0,all,True,True,3077,2,1,PNV J19321040-2052505,ordinary
+v554635,0,unguarded,True,True,3077,2,1,PNV J19321040-2052505,ordinary
+v554635,1,own,True,True,3074,0,0,PNV J19321040-2052505,ordinary
+v554635,1,all,True,True,3074,0,0,PNV J19321040-2052505,ordinary
+v554635,1,unguarded,True,True,3074,0,0,PNV J19321040-2052505,ordinary
+v554635,2,own,True,True,3077,0,0,PNV J19321040-2052505,ordinary
+v554635,2,all,True,True,3077,0,0,PNV J19321040-2052505,ordinary
+v554635,2,unguarded,True,True,3077,0,0,PNV J19321040-2052505,ordinary
+v10867963,0,own,True,True,3519,0,0,TCP J21091443-0917104,wz
+v10867963,0,all,True,True,3519,0,0,TCP J21091443-0917104,wz
+v10867963,0,unguarded,True,True,3519,0,0,TCP J21091443-0917104,wz
+v10867963,1,own,True,True,3539,0,0,TCP J21091443-0917104,wz
+v10867963,1,all,True,True,3539,0,0,TCP J21091443-0917104,wz
+v10867963,1,unguarded,True,True,3539,0,0,TCP J21091443-0917104,wz
+v10867963,2,own,True,True,3522,0,0,TCP J21091443-0917104,wz
+v10867963,2,all,True,True,3522,0,0,TCP J21091443-0917104,wz
+v10867963,2,unguarded,True,True,3522,0,0,TCP J21091443-0917104,wz
+v10868072,0,own,False,True,5163,0,0,TCP J20522886+1637203,wz
+v10868072,0,all,False,True,5163,0,0,TCP J20522886+1637203,wz
+v10868072,0,unguarded,False,True,5163,0,0,TCP J20522886+1637203,wz
+v10868072,1,own,True,True,5153,0,0,TCP J20522886+1637203,wz
+v10868072,1,all,True,True,5153,0,0,TCP J20522886+1637203,wz
+v10868072,1,unguarded,True,True,5153,0,0,TCP J20522886+1637203,wz
+v10868072,2,own,True,True,5118,0,0,TCP J20522886+1637203,wz
+v10868072,2,all,True,True,5118,1,0,TCP J20522886+1637203,wz
+v10868072,2,unguarded,True,True,5118,1,0,TCP J20522886+1637203,wz
+v2388296,0,own,False,True,5245,0,0,TCP J20315286+2740166,wz
+v2388296,0,all,False,True,5245,0,0,TCP J20315286+2740166,wz
+v2388296,0,unguarded,False,True,5245,0,0,TCP J20315286+2740166,wz
+v2388296,1,own,True,True,5220,0,0,TCP J20315286+2740166,wz
+v2388296,1,all,True,True,5220,0,0,TCP J20315286+2740166,wz
+v2388296,1,unguarded,True,True,5220,0,0,TCP J20315286+2740166,wz
+v2388296,2,own,True,True,5247,0,0,TCP J20315286+2740166,wz
+v2388296,2,all,True,True,5247,0,0,TCP J20315286+2740166,wz
+v2388296,2,unguarded,True,True,5247,0,0,TCP J20315286+2740166,wz
+v477599,0,own,False,True,5011,0,0,PNV J20422233+2712111,ordinary
+v477599,0,all,False,True,5011,1,0,PNV J20422233+2712111,ordinary
+v477599,0,unguarded,False,True,5011,1,0,PNV J20422233+2712111,ordinary
+v477599,1,own,True,True,5019,0,0,PNV J20422233+2712111,ordinary
+v477599,1,all,True,True,5019,1,0,PNV J20422233+2712111,ordinary
+v477599,1,unguarded,True,True,5019,1,0,PNV J20422233+2712111,ordinary
+v477599,2,own,True,True,5023,0,0,PNV J20422233+2712111,ordinary
+v477599,2,all,True,True,5023,0,0,PNV J20422233+2712111,ordinary
+v477599,2,unguarded,True,True,5023,0,0,PNV J20422233+2712111,ordinary
+v545253,0,own,False,True,4894,0,0,PNV J20205397+2508145,wz
+v545253,0,all,False,True,4894,0,0,PNV J20205397+2508145,wz
+v545253,0,unguarded,False,True,4894,0,0,PNV J20205397+2508145,wz
+v545253,1,own,True,True,4908,0,0,PNV J20205397+2508145,wz
+v545253,1,all,True,True,4908,0,0,PNV J20205397+2508145,wz
+v545253,1,unguarded,True,True,4908,0,0,PNV J20205397+2508145,wz
+v545253,2,own,True,True,4915,0,0,PNV J20205397+2508145,wz
+v545253,2,all,True,True,4915,0,0,PNV J20205397+2508145,wz
+v545253,2,unguarded,True,True,4915,0,0,PNV J20205397+2508145,wz
+v838130,0,own,False,True,6467,0,0,TCP J20225930+5239030,wz
+v838130,0,all,False,True,6467,1,0,TCP J20225930+5239030,wz
+v838130,0,unguarded,False,True,6467,1,0,TCP J20225930+5239030,wz
+v838130,1,own,True,True,6453,0,0,TCP J20225930+5239030,wz
+v838130,1,all,True,True,6453,0,0,TCP J20225930+5239030,wz
+v838130,1,unguarded,True,True,6453,0,0,TCP J20225930+5239030,wz
+v838130,2,own,True,True,6485,0,0,TCP J20225930+5239030,wz
+v838130,2,all,True,True,6485,1,0,TCP J20225930+5239030,wz
+v838130,2,unguarded,True,True,6485,1,0,TCP J20225930+5239030,wz
+v10939,0,own,True,True,8323,1386,180,SS Cyg,ordinary
+v10939,0,all,True,True,8323,1387,180,SS Cyg,ordinary
+v10939,0,unguarded,True,True,8323,1387,182,SS Cyg,ordinary
+v10939,1,own,True,True,8007,1,0,SS Cyg,ordinary
+v10939,1,all,True,True,8007,1,0,SS Cyg,ordinary
+v10939,1,unguarded,True,True,8007,1,0,SS Cyg,ordinary
+v10939,2,own,True,True,7944,0,0,SS Cyg,ordinary
+v10939,2,all,True,True,7944,0,0,SS Cyg,ordinary
+v10939,2,unguarded,True,True,7944,0,0,SS Cyg,ordinary
+v2221481,0,own,False,True,3759,0,0,TCP J22194001+0452101,wz
+v2221481,0,all,False,True,3759,1,0,TCP J22194001+0452101,wz
+v2221481,0,unguarded,False,True,3759,1,0,TCP J22194001+0452101,wz
+v2221481,1,own,True,True,3756,0,0,TCP J22194001+0452101,wz
+v2221481,1,all,True,True,3756,0,0,TCP J22194001+0452101,wz
+v2221481,1,unguarded,True,True,3756,0,0,TCP J22194001+0452101,wz
+v2221481,2,own,True,True,3759,0,0,TCP J22194001+0452101,wz
+v2221481,2,all,True,True,3759,0,0,TCP J22194001+0452101,wz
+v2221481,2,unguarded,True,True,3759,0,0,TCP J22194001+0452101,wz
+v25135,0,own,True,True,4465,3,0,RU Peg,ordinary
+v25135,0,all,True,True,4465,125,26,RU Peg,ordinary
+v25135,0,unguarded,True,True,4465,125,26,RU Peg,ordinary
+v25135,1,own,True,True,4347,0,0,RU Peg,ordinary
+v25135,1,all,True,True,4347,1,0,RU Peg,ordinary
+v25135,1,unguarded,True,True,4347,1,0,RU Peg,ordinary
+v25135,2,own,True,True,4274,0,0,RU Peg,ordinary
+v25135,2,all,True,True,4274,0,0,RU Peg,ordinary
+v25135,2,unguarded,True,True,4274,0,0,RU Peg,ordinary
+v256251,0,own,True,True,4614,4,1,V0624 Peg,wz
+v256251,0,all,True,True,4614,6,1,V0624 Peg,wz
+v256251,0,unguarded,True,True,4614,6,1,V0624 Peg,wz
+v256251,1,own,True,True,4619,0,0,V0624 Peg,wz
+v256251,1,all,True,True,4619,0,0,V0624 Peg,wz
+v256251,1,unguarded,True,True,4619,0,0,V0624 Peg,wz
+v256251,2,own,True,True,4619,0,0,V0624 Peg,wz
+v256251,2,all,True,True,4619,0,0,V0624 Peg,wz
+v256251,2,unguarded,True,True,4619,0,0,V0624 Peg,wz
+v398847,0,own,True,True,4703,1,0,V0777 Peg,wz
+v398847,0,all,True,True,4703,2,0,V0777 Peg,wz
+v398847,0,unguarded,True,True,4703,2,0,V0777 Peg,wz
+v398847,1,own,True,True,4700,1,0,V0777 Peg,wz
+v398847,1,all,True,True,4700,1,0,V0777 Peg,wz
+v398847,1,unguarded,True,True,4700,1,0,V0777 Peg,wz
+v398847,2,own,True,True,4684,0,0,V0777 Peg,wz
+v398847,2,all,True,True,4684,0,0,V0777 Peg,wz
+v398847,2,unguarded,True,True,4684,44,8,V0777 Peg,wz
+v52607,0,own,True,True,3255,41,6,CS Ind,ordinary
+v52607,0,all,True,True,3255,129,21,CS Ind,ordinary
+v52607,0,unguarded,True,True,3255,129,21,CS Ind,ordinary
+v52607,1,own,True,True,3218,0,0,CS Ind,ordinary
+v52607,1,all,True,True,3218,0,0,CS Ind,ordinary
+v52607,1,unguarded,True,True,3218,0,0,CS Ind,ordinary
+v52607,2,own,True,True,3220,0,0,CS Ind,ordinary
+v52607,2,all,True,True,3220,0,0,CS Ind,ordinary
+v52607,2,unguarded,True,True,3220,0,0,CS Ind,ordinary
+v10848683,0,own,False,False,1316,0,0,ASASSN-25ce,wz
+v10848683,0,all,False,False,1316,0,0,ASASSN-25ce,wz
+v10848683,0,unguarded,False,False,1316,0,0,ASASSN-25ce,wz
+v10848683,1,own,True,True,1275,0,0,ASASSN-25ce,wz
+v10848683,1,all,True,True,1275,0,0,ASASSN-25ce,wz
+v10848683,1,unguarded,True,True,1275,0,0,ASASSN-25ce,wz
+v10848683,2,own,True,True,1275,0,0,ASASSN-25ce,wz
+v10848683,2,all,True,True,1275,0,0,ASASSN-25ce,wz
+v10848683,2,unguarded,True,True,1275,0,0,ASASSN-25ce,wz
+v146,0,own,True,True,6236,33,6,DX And,ordinary
+v146,0,all,True,True,6236,37,6,DX And,ordinary
+v146,0,unguarded,True,True,6236,37,6,DX And,ordinary
+v146,1,own,True,True,6203,0,0,DX And,ordinary
+v146,1,all,True,True,6203,0,0,DX And,ordinary
+v146,1,unguarded,True,True,6203,0,0,DX And,ordinary
+v146,2,own,True,True,6248,0,0,DX And,ordinary
+v146,2,all,True,True,6248,0,0,DX And,ordinary
+v146,2,unguarded,True,True,6248,0,0,DX And,ordinary
+v2344951,0,own,False,True,7163,0,0,TCP J23580961+5502508,wz
+v2344951,0,all,False,True,7163,0,0,TCP J23580961+5502508,wz
+v2344951,0,unguarded,False,True,7163,0,0,TCP J23580961+5502508,wz
+v2344951,1,own,True,True,7151,0,0,TCP J23580961+5502508,wz
+v2344951,1,all,True,True,7151,0,0,TCP J23580961+5502508,wz
+v2344951,1,unguarded,True,True,7151,0,0,TCP J23580961+5502508,wz
+v2344951,2,own,True,True,7164,0,0,TCP J23580961+5502508,wz
+v2344951,2,all,True,True,7164,1,0,TCP J23580961+5502508,wz
+v2344951,2,unguarded,True,True,7164,1,0,TCP J23580961+5502508,wz
+v2390073,0,own,False,False,2621,0,0,ASASSN-24fo,wz
+v2390073,0,all,False,False,2621,0,0,ASASSN-24fo,wz
+v2390073,0,unguarded,False,False,2621,0,0,ASASSN-24fo,wz
+v2390073,1,own,True,True,2593,0,0,ASASSN-24fo,wz
+v2390073,1,all,True,True,2593,0,0,ASASSN-24fo,wz
+v2390073,1,unguarded,True,True,2593,0,0,ASASSN-24fo,wz
+v2390073,2,own,True,True,2593,0,0,ASASSN-24fo,wz
+v2390073,2,all,True,True,2593,0,0,ASASSN-24fo,wz
+v2390073,2,unguarded,True,True,2593,0,0,ASASSN-24fo,wz
+v285404,0,own,False,True,2074,0,0,FW Gru,wz
+v285404,0,all,False,True,2074,0,0,FW Gru,wz
+v285404,0,unguarded,False,True,2074,0,0,FW Gru,wz
+v285404,1,own,True,True,2070,0,0,FW Gru,wz
+v285404,1,all,True,True,2070,0,0,FW Gru,wz
+v285404,1,unguarded,True,True,2070,0,0,FW Gru,wz
+v285404,2,own,True,True,2075,0,0,FW Gru,wz
+v285404,2,all,True,True,2075,0,0,FW Gru,wz
+v285404,2,unguarded,True,True,2075,0,0,FW Gru,wz
+v399022,0,own,True,True,3128,0,0,MN Psc,wz
+v399022,0,all,True,True,3128,0,0,MN Psc,wz
+v399022,0,unguarded,True,True,3128,0,0,MN Psc,wz
+v399022,1,own,True,True,3132,0,0,MN Psc,wz
+v399022,1,all,True,True,3132,0,0,MN Psc,wz
+v399022,1,unguarded,True,True,3132,0,0,MN Psc,wz
+v399022,2,own,True,True,3043,0,0,MN Psc,wz
+v399022,2,all,True,True,3043,0,0,MN Psc,wz
+v399022,2,unguarded,True,True,3043,0,0,MN Psc,wz
