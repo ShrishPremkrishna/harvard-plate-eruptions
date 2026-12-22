@@ -5,7 +5,6 @@ python code/fetch.py curves      one part: vsx, curves, visual, gaia, cutouts or
 """
 
 from io import StringIO
-from xml.etree import ElementTree
 import base64
 import csv
 import gzip
@@ -13,6 +12,7 @@ import sys
 import time
 
 import pandas as pd
+import requests
 
 from archive import (
     CURVE_COLUMNS, DATA, INPUTS, curve_path, cutout_path, in_parallel, pack, post, project,
@@ -75,34 +75,31 @@ def curves():
 
 
 def visual():
-    """AAVSO visual estimates of 35 ordinary dwarf novae, 1883 to 1990."""
+    """AAVSO visual estimates of 35 ordinary dwarf novae, 1883 to 1990.
+
+    AAVSO is run for its observers, so this asks for one star at a time, with a pause
+    before each request, and stops at the first refusal. Saved stars are not asked for again.
+    """
     d = pd.read_csv(INPUTS / "targets.csv")
     d = d[d.group == "ordinary"]
     path = lambda r: DATA / "visual" / f"v{r.OID}.csv.gz"
     columns = "JD mag val fainterThan obsType".split()
-
-    def one(r):
-        reply = session().get(VSX, params=dict(view="api.object", ident=r.Name), timeout=60)
-        star = ElementTree.fromstring(reply.content)
-        assert int(star.findtext("OID")) == r.OID, "unexpected star"
-        query = dict(view="api.delim", ident=star.findtext("AUID"), delimiter="@@@")
-        reply = session().get(
-            VSX, params=dict(query, fromjd=2409000, tojd=2448000), timeout=180
-        )
-        reply.raise_for_status()
-        lines = [x.split("@@@") for x in reply.content.decode("latin1").splitlines() if x]
+    todo = [r for r in d.itertuples() if not path(r).exists()]
+    print(len(d), "visual records,", len(todo), "to fetch", flush=True)
+    for done, r in enumerate(todo):
+        time.sleep(10)
+        query = dict(view="api.delim", ident=r.AUID, delimiter="@@@")
+        reply = requests.get(VSX, params=dict(query, fromjd=2409000, tojd=2448000), timeout=180)
+        text = reply.content.decode("latin1")
+        if reply.status_code != 200 or not text.startswith("JD@@@"):
+            print("AAVSO declined a request. Please wait an hour or more, then run this again.")
+            return todo[done:]
+        lines = [x.split("@@@") for x in text.splitlines() if x]
         take = [lines[0].index(c) for c in columns]
         out = StringIO()
         csv.writer(out, lineterminator="\n").writerows([x[i] for i in take] for x in lines)
         pack(path(r), out.getvalue())
-        time.sleep(2)
-
-    todo = [r for r in d.itertuples() if not path(r).exists()]
-    print(len(d), "visual records,", len(todo), "to fetch", flush=True)
-    failed = in_parallel(one, todo, workers=1)
-    if failed:
-        print("AAVSO limits rapid requests. Wait a few minutes before trying again.")
-    return failed
+    return []
 
 
 def gaia():

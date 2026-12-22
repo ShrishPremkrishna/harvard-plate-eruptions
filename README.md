@@ -32,7 +32,7 @@ pip install -r requirements.txt
 ./reproduce.sh
 ```
 
-This downloads the data from the public archives (about 0.5 GB, 20 minutes when we last ran it), rebuilds every result, table and figure in about 3 minutes more on four cores, and ends by checking the results against the numbers in the paper. If the download stops, run it again and it picks up where it left off. Archives change, so a later run may differ slightly. AAVSO limits rapid requests, so avoid downloading its records several times in a row.
+This downloads the data from the public archives (about 0.5 GB, 20 minutes when we last ran it), rebuilds every result, table and figure in about 3 minutes more on four cores, and ends by checking the results against the numbers in the paper. If the download stops, run it again and it picks up where it left off. Archives change, so a later run may differ slightly. The AAVSO step asks slowly on purpose, one star every ten seconds, and keeps what it has. Please leave the pauses in.
 
 To check only V455 And, see its plates in [`results/named_plates.csv`](results/named_plates.csv). The two DASCH entries to read are in [`inputs/v455_entries.csv`](inputs/v455_entries.csv).
 
