@@ -6,7 +6,7 @@
 
 [Read the paper (PDF)](paper/paper.pdf) · [LaTeX source](paper/paper.tex) · [Every named plate, as a table](results/named_plates.csv)
 
-V455 Andromedae is a nearby dwarf nova that has been seen to erupt once, in 2007. Harvard's old photographic plates show it erupting in **July 1923**, and probably in **June and July 1904**. They also show eruptions of six more stars of this rare kind between 1905 and 1968.
+V455 Andromedae is a nearby dwarf nova that has been seen to erupt once, in 2007. Harvard's old photographic plates show it erupting in **July 1923**, and probably in **June and July 1904**. They also show TCP J00590972+3438357 erupting in **December 1937**, and probably five more stars of this rare kind between 1905 and 1968.
 
 ![V455 And on four plates, and its light curves in 1904 and 1923](paper/figures/v455.png)
 
@@ -32,7 +32,7 @@ pip install -r requirements.txt
 ./reproduce.sh
 ```
 
-This downloads the data from the public archives (about 0.5 GB, 20 minutes when we last ran it), rebuilds every result, table and figure in about 3 minutes more on four cores, and ends by checking the results against the numbers in the paper. If the download stops, run it again and it picks up where it left off. Archives change, so a later run may differ slightly. The AAVSO step asks slowly on purpose, one star every ten seconds, and keeps what it has. Please leave the pauses in.
+This downloads the data from the public archives (about 0.5 GB; 20 minutes when we last ran it, plus about six minutes of pauses at AAVSO), rebuilds every result, table and figure in about 3 minutes more on four cores, and ends by checking the results against the numbers in the paper. If the download stops, run it again and it picks up where it left off. Archives change, so a later run may differ slightly. The AAVSO step asks slowly on purpose, one star every ten seconds, and keeps what it has. Please leave the pauses in.
 
 To check only V455 And, see its plates in [`results/named_plates.csv`](results/named_plates.csv). The two DASCH entries to read are in [`inputs/v455_entries.csv`](inputs/v455_entries.csv).
 

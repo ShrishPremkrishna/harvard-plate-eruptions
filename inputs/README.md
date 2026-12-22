@@ -4,7 +4,7 @@ Angles are in degrees at epoch 2000, motions in milliarcseconds per year (east a
 
 | File | What it lists |
 |---|---|
-| `targets.csv` | The 136 stars, by VSX number and name: 101 listed as WZ Sge type (`wz`) and 35 `ordinary` dwarf novae, with the AAVSO identifiers (`AUID`) of the latter. The program fetches their types, positions and brightness ranges. |
+| `targets.csv` | The 136 stars, by VSX number and name: 101 listed as WZ Sge type (`wz`) and 35 `ordinary` dwarf novae, with the AAVSO identifiers (`AUID`) of the latter. The program fetches their types, positions and brightness ranges from VizieR. |
 | `trial_stars.csv` | The 43 stars of the exploratory trial, kept out of the 136, as V455 And was. |
 | `requests.csv` | The archive entries read for each star and its two comparison stars. `direct` is the position's own entry, `near` a neighbour's, `proxy` an entry used only to know which plates exist. `entryMag` is the catalogue brightness of the entry. An empty position means VSX's, which the program fills in. |
 | `blank_design.csv`, `blank_requests.csv` | The 750 empty positions, ten for each of 75 stars, how well they match, and the entries read for them. |
@@ -12,6 +12,14 @@ Angles are in degrees at epoch 2000, motions in milliarcseconds per year (east a
 | `tiles.csv` | Centres of the extra fields used for reference stars. |
 | `v455_entries.csv` | The archive entries of V455 And and its bright neighbour. |
 | `known_outbursts.csv` | Outbursts of the 101 stars already found on photographic plates by others. |
+
+## If a rebuild differs
+
+The search takes each star's type, position and brightness range from VSX, which is updated over time. On 22 December 2026 VizieR served the VSX version of 18 October 2026, and the file the program made from it, `data/vsx.csv`, had this SHA-256 checksum:
+
+`f3cdb99c69e10ee4c7f1f125f70f3afe908f43879fadf1d76d41fd07e64d1ed8`
+
+If yours is different, VSX has changed for at least one of the 136 stars.
 
 ## The order of events
 
